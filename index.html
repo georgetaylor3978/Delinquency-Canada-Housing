@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delinquency Data Dashboard</title>
+    <!-- Tailwind CSS for modern styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Chart.js for beautiful, interactive charts -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- PapaParse to read your CSV file easily -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <div class="max-w-7xl mx-auto px-4 py-8">
+        <!-- Header -->
+        <div class="mb-8 border-b pb-6">
+            <h1 class="text-3xl font-bold text-gray-900">📈 Delinquency Data Dashboard</h1>
+            <p class="text-gray-500 mt-2">Interactive visualization of localized delinquency rates over time.</p>
+        </div>
+
+        <!-- Dashboard Contents -->
+        <div id="dashboardContent">
+            <!-- Filters Section -->
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-4 mb-8 bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <div>
+                    <label class="block text-sm font-semibold text-gray-600 mb-2">Location Type</label>
+                    <select id="locTypeFilter" class="w-full p-2 border rounded-lg bg-gray-50 focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm">
+                        <option value="ALL">All Types</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold text-gray-600 mb-2">Region</label>
+                    <select id="regionFilter" class="w-full p-2 border rounded-lg bg-gray-50 focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm" disabled>
+                        <option value="ALL">Select a Region</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold text-gray-600 mb-2">Location Name</label>
+                    <select id="locationFilter" class="w-full p-2 border rounded-lg bg-gray-50 focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm" disabled>
+                        <option value="ALL">Select a Location</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold text-gray-600 mb-2">Start Year</label>
+                    <select id="startYearFilter" class="w-full p-2 border border-blue-200 rounded-lg bg-blue-50/50 focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm font-medium text-blue-900">
+                        <!-- Populated dynamically -->
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold text-gray-600 mb-2">End Year</label>
+                    <select id="endYearFilter" class="w-full p-2 border border-blue-200 rounded-lg bg-blue-50/50 focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm font-medium text-blue-900">
+                        <!-- Populated dynamically -->
+                    </select>
+                </div>
+            </div>
+
+            <!-- Metric Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <p class="text-sm font-medium text-gray-400 uppercase">Average Rate (Selection)</p>
+                    <p id="avgRateMetric" class="text-3xl font-bold text-gray-900 mt-2">--%</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <p class="text-sm font-medium text-gray-400 uppercase">Peak Delinquency Rate</p>
+                    <p id="peakRateMetric" class="text-3xl font-bold text-red-600 mt-2">--%</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <p class="text-sm font-medium text-gray-400 uppercase">Total Data Points</p>
+                    <p id="totalPointsMetric" class="text-3xl font-bold text-blue-600 mt-2">--</p>
+                </div>
+            </div>
+
+            <!-- Chart -->
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100 mb-8">
+                <h2 class="text-xl font-bold text-gray-900 mb-4">Delinquency Rate (%) Over Time</h2>
+                <div class="h-[400px]">
+                    <canvas id="delinquencyChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let rawData = [];
+        let uniqueYears = [];
+        let chartInstance = null;
+
+        // 1. Automatically load "delinquency_data.csv" from the same directory
+        Papa.parse('delinquency_data.csv', {
+            download: true,
+            header: true,
+            skipEmptyLines: true,
+            complete: function(results) {
+                rawData = results.data;
+                
+                if (rawData.length > 0 && 'LocType' in rawData[0] && 'Rate (%)' in rawData[0]) {
+                    // Pre-calculate valid timestamps and months/years
+                    rawData.forEach(item => {
+                        if (item.Year && item.Month) {
+                            const parsedDate = new Date(`${item.Year} ${item.Month} 1`);
+                            item._timestamp = parsedDate.getTime();
+                            item._dateLabel = `${item.Month} ${item.Year}`;
+                            item._yearInt = parseInt(item.Year);
+                        }
+                    });
+
+                    // Extract all unique years and sort them chronologically
+                    const yearsSet = new Set();
+                    rawData.forEach(item => {
+                        if (item._yearInt && !isNaN(item._yearInt)) {
+                            yearsSet.add(item._yearInt);
+                        }
+                    });
+                    uniqueYears = Array.from(yearsSet).sort((a, b) => a - b);
+
+                    initializeDashboard();
+                } else {
+                    alert("Data structure error: Please check that 'delinquency_data.csv' has columns: LocType, Region, Location Name, Year, Month, Rate (%)");
+                }
+            },
+            error: function(err) {
+                alert("Error loading 'delinquency_data.csv'. Ensure the file is named correctly and located in the same folder as this index.html file.");
+            }
+        });
+
+        function initializeDashboard() {
+            // Populate LocType Filter
+            const locTypes = [...new Set(rawData.map(item => item.LocType))].filter(Boolean);
+            const locTypeSelect = document.getElementById('locTypeFilter');
+            locTypes.forEach(type => {
+                locTypeSelect.add(new Option(type, type));
+            });
+
+            // Populate Year Filters
+            const startYearSelect = document.getElementById('startYearFilter');
+            const endYearSelect = document.getElementById('endYearFilter');
+            
+            startYearSelect.innerHTML = '';
+            endYearSelect.innerHTML = '';
+
+            uniqueYears.forEach(year => {
+                startYearSelect.add(new Option(year, year));
+                endYearSelect.add(new Option(year, year));
+            });
+
+            // Default to the first year and the last year found in the dataset
+            if (uniqueYears.length > 0) {
+                startYearSelect.value = uniqueYears[0];
+                endYearSelect.value = uniqueYears[uniqueYears.length - 1];
+            }
+
+            // Event Listeners
+            locTypeSelect.addEventListener('change', handleLocTypeChange);
+            document.getElementById('regionFilter').addEventListener('change', handleRegionChange);
+            document.getElementById('locationFilter').addEventListener('change', updateVisualization);
+            
+            startYearSelect.addEventListener('change', handleYearRangeSafety);
+            endYearSelect.addEventListener('change', handleYearRangeSafety);
+
+            updateVisualization();
+        }
+
+        // Safety: Prevent Start Year from being set later than End Year
+        function handleYearRangeSafety() {
+            const startYear = parseInt(document.getElementById('startYearFilter').value);
+            const endYear = parseInt(document.getElementById('endYearFilter').value);
+
+            if (startYear > endYear) {
+                document.getElementById('endYearFilter').value = startYear;
+            }
+            updateVisualization();
+        }
+
+        function handleLocTypeChange() {
+            const locType = document.getElementById('locTypeFilter').value;
+            const regionSelect = document.getElementById('regionFilter');
+            const locationSelect = document.getElementById('locationFilter');
+
+            regionSelect.innerHTML = '<option value="ALL">All Regions</option>';
+            locationSelect.innerHTML = '<option value="ALL">All Locations</option>';
+            locationSelect.disabled = true;
+
+            if (locType === 'ALL') {
+                regionSelect.disabled = true;
+                updateVisualization();
+                return;
+            }
+
+            const filteredData = rawData.filter(item => item.LocType === locType);
+            const regions = [...new Set(filteredData.map(item => item.Region))].filter(Boolean);
+            
+            regions.forEach(region => {
+                regionSelect.add(new Option(region, region));
+            });
+
+            regionSelect.disabled = false;
+            updateVisualization();
+        }
+
+        function handleRegionChange() {
+            const locType = document.getElementById('locTypeFilter').value;
+            const region = document.getElementById('regionFilter').value;
+            const locationSelect = document.getElementById('locationFilter');
+
+            locationSelect.innerHTML = '<option value="ALL">All Locations</option>';
+
+            if (region === 'ALL') {
+                locationSelect.disabled = true;
+                updateVisualization();
+                return;
+            }
+
+            const filteredData = rawData.filter(item => item.LocType === locType && item.Region === region);
+            const locations = [...new Set(filteredData.map(item => item['Location Name']))].filter(Boolean);
+
+            locations.forEach(loc => {
+                locationSelect.add(new Option(loc, loc));
+            });
+
+            locationSelect.disabled = false;
+            updateVisualization();
+        }
+
+        function updateVisualization() {
+            const locType = document.getElementById('locTypeFilter').value;
+            const region = document.getElementById('regionFilter').value;
+            const location = document.getElementById('locationFilter').value;
+            
+            const startYear = parseInt(document.getElementById('startYearFilter').value);
+            const endYear = parseInt(document.getElementById('endYearFilter').value);
+
+            // Apply Filters (Including Year Boundaries)
+            let filtered = rawData;
+            if (locType !== 'ALL') filtered = filtered.filter(item => item.LocType === locType);
+            if (region !== 'ALL') filtered = filtered.filter(item => item.Region === region);
+            if (location !== 'ALL') filtered = filtered.filter(item => item['Location Name'] === location);
+            
+            // Filter by Year Bounds
+            if (!isNaN(startYear) && !isNaN(endYear)) {
+                filtered = filtered.filter(item => item._yearInt >= startYear && item._yearInt <= endYear);
+            }
+
+            // Calculate Metrics
+            if (filtered.length > 0) {
+                const rates = filtered.map(item => parseFloat(item['Rate (%)'])).filter(r => !isNaN(r));
+                const avgRate = rates.reduce((a, b) => a + b, 0) / rates.length;
+                const peakRate = Math.max(...rates);
+
+                document.getElementById('avgRateMetric').innerText = `${avgRate.toFixed(2)}%`;
+                document.getElementById('peakRateMetric').innerText = `${peakRate.toFixed(2)}%`;
+                document.getElementById('totalPointsMetric').innerText = filtered.length;
+            } else {
+                document.getElementById('avgRateMetric').innerText = '--%';
+                document.getElementById('peakRateMetric').innerText = '--%';
+                document.getElementById('totalPointsMetric').innerText = '0';
+            }
+
+            // Sort filtered data chronologically
+            const chronologicalData = [...filtered].sort((a, b) => a._timestamp - b._timestamp);
+
+            // Generate full chronological date labels for the X-axis (filtered by the selected years)
+            const uniqueDateLabelsMap = {};
+            rawData.forEach(item => {
+                if (item._yearInt >= startYear && item._yearInt <= endYear && item._timestamp) {
+                    uniqueDateLabelsMap[item._timestamp] = item._dateLabel;
+                }
+            });
+            const sortedTimelineKeys = Object.keys(uniqueDateLabelsMap).map(Number).sort((a,b) => a - b);
+            const labels = sortedTimelineKeys.map(key => uniqueDateLabelsMap[key]);
+            
+            // Map rates by location
+            const locationsInFilter = [...new Set(chronologicalData.map(item => item['Location Name']))];
+            const datasets = locationsInFilter.slice(0, 5).map((loc, index) => {
+                const locData = chronologicalData.filter(item => item['Location Name'] === loc);
+                const colors = ['#3b82f6', '#10b981', '#f59e0b', '#ef4444', '#8b5cf6'];
+                
+                return {
+                    label: loc,
+                    data: labels.map(label => {
+                        const match = locData.find(item => item._dateLabel === label);
+                        return match ? parseFloat(match['Rate (%)']) : null;
+                    }),
+                    borderColor: colors[index % colors.length],
+                    backgroundColor: 'transparent',
+                    tension: 0.2
+                };
+            });
+
+            // Draw/Update Chart
+            const ctx = document.getElementById('delinquencyChart').getContext('2d');
+            if (chartInstance) chartInstance.destroy();
+
+            chartInstance = new Chart(ctx, {
+                type: 'line',
+                data: { labels, datasets },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            title: { display: true, text: 'Delinquency Rate (%)' }
+                        }
+                    }
+                }
+            });
+        }
+    </script>
+</body>
+</html>

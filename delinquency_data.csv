@@ -1,0 +1,2431 @@
+Region,Location Name,LocType,Year,Month,Rate (%)
+CAD,Canada,National,2012,Sep,0.38
+CAD,Canada,National,2012,Dec,0.37
+CAD,Canada,National,2013,Mar,0.37
+CAD,Canada,National,2013,Jun,0.35
+CAD,Canada,National,2013,Sep,0.35
+CAD,Canada,National,2013,Dec,0.35
+CAD,Canada,National,2014,Mar,0.37
+CAD,Canada,National,2014,Jun,0.34
+CAD,Canada,National,2014,Sep,0.34
+CAD,Canada,National,2014,Dec,0.35
+CAD,Canada,National,2015,Mar,0.36
+CAD,Canada,National,2015,Jun,0.35
+CAD,Canada,National,2015,Sep,0.35
+CAD,Canada,National,2015,Dec,0.35
+CAD,Canada,National,2016,Mar,0.36
+CAD,Canada,National,2016,Jun,0.35
+CAD,Canada,National,2016,Sep,0.35
+CAD,Canada,National,2016,Dec,0.34
+CAD,Canada,National,2017,Mar,0.34
+CAD,Canada,National,2017,Jun,0.32
+CAD,Canada,National,2017,Sep,0.3
+CAD,Canada,National,2017,Dec,0.29
+CAD,Canada,National,2018,Mar,0.29
+CAD,Canada,National,2018,Jun,0.28
+CAD,Canada,National,2018,Sep,0.28
+CAD,Canada,National,2018,Dec,0.3
+CAD,Canada,National,2019,Mar,0.3
+CAD,Canada,National,2019,Jun,0.29
+CAD,Canada,National,2019,Sep,0.29
+CAD,Canada,National,2019,Dec,0.29
+CAD,Canada,National,2020,Mar,0.29
+CAD,Canada,National,2020,Jun,0.29
+CAD,Canada,National,2020,Sep,0.29
+CAD,Canada,National,2020,Dec,0.25
+CAD,Canada,National,2021,Mar,0.24
+CAD,Canada,National,2021,Jun,0.21
+CAD,Canada,National,2021,Sep,0.2
+CAD,Canada,National,2021,Dec,0.19
+CAD,Canada,National,2022,Mar,0.17
+CAD,Canada,National,2022,Jun,0.16
+CAD,Canada,National,2022,Sep,0.14
+CAD,Canada,National,2022,Dec,0.14
+CAD,Canada,National,2023,Mar,0.15
+CAD,Canada,National,2023,Jun,0.15
+CAD,Canada,National,2023,Sep,0.15
+CAD,Canada,National,2023,Dec,0.17
+CAD,Canada,National,2024,Mar,0.19
+CAD,Canada,National,2024,Jun,0.19
+CAD,Canada,National,2024,Sep,0.2
+CAD,Canada,National,2024,Dec,0.21
+CAD,Canada,National,2025,Mar,0.23
+CAD,Canada,National,2025,Jun,0.22
+CAD,Canada,National,2025,Sep,0.22
+CAD,Canada,National,2025,Dec,0.24
+AB,Alberta,Provinces,2012,Sep,0.6
+AB,Alberta,Provinces,2012,Dec,0.55
+AB,Alberta,Provinces,2013,Mar,0.52
+AB,Alberta,Provinces,2013,Jun,0.47
+AB,Alberta,Provinces,2013,Sep,0.45
+AB,Alberta,Provinces,2013,Dec,0.43
+AB,Alberta,Provinces,2014,Mar,0.42
+AB,Alberta,Provinces,2014,Jun,0.37
+AB,Alberta,Provinces,2014,Sep,0.34
+AB,Alberta,Provinces,2014,Dec,0.32
+AB,Alberta,Provinces,2015,Mar,0.32
+AB,Alberta,Provinces,2015,Jun,0.33
+AB,Alberta,Provinces,2015,Sep,0.35
+AB,Alberta,Provinces,2015,Dec,0.36
+AB,Alberta,Provinces,2016,Mar,0.41
+AB,Alberta,Provinces,2016,Jun,0.45
+AB,Alberta,Provinces,2016,Sep,0.53
+AB,Alberta,Provinces,2016,Dec,0.53
+AB,Alberta,Provinces,2017,Mar,0.54
+AB,Alberta,Provinces,2017,Jun,0.52
+AB,Alberta,Provinces,2017,Sep,0.51
+AB,Alberta,Provinces,2017,Dec,0.5
+AB,Alberta,Provinces,2018,Mar,0.5
+AB,Alberta,Provinces,2018,Jun,0.46
+AB,Alberta,Provinces,2018,Sep,0.47
+AB,Alberta,Provinces,2018,Dec,0.5
+AB,Alberta,Provinces,2019,Mar,0.5
+AB,Alberta,Provinces,2019,Jun,0.51
+AB,Alberta,Provinces,2019,Sep,0.5
+AB,Alberta,Provinces,2019,Dec,0.49
+AB,Alberta,Provinces,2020,Mar,0.51
+AB,Alberta,Provinces,2020,Jun,0.51
+AB,Alberta,Provinces,2020,Sep,0.49
+AB,Alberta,Provinces,2020,Dec,0.44
+AB,Alberta,Provinces,2021,Mar,0.45
+AB,Alberta,Provinces,2021,Jun,0.42
+AB,Alberta,Provinces,2021,Sep,0.41
+AB,Alberta,Provinces,2021,Dec,0.41
+AB,Alberta,Provinces,2022,Mar,0.38
+AB,Alberta,Provinces,2022,Jun,0.34
+AB,Alberta,Provinces,2022,Sep,0.31
+AB,Alberta,Provinces,2022,Dec,0.3
+AB,Alberta,Provinces,2023,Mar,0.3
+AB,Alberta,Provinces,2023,Jun,0.28
+AB,Alberta,Provinces,2023,Sep,0.27
+AB,Alberta,Provinces,2023,Dec,0.28
+AB,Alberta,Provinces,2024,Mar,0.28
+AB,Alberta,Provinces,2024,Jun,0.28
+AB,Alberta,Provinces,2024,Sep,0.26
+AB,Alberta,Provinces,2024,Dec,0.27
+AB,Alberta,Provinces,2025,Mar,0.28
+AB,Alberta,Provinces,2025,Jun,0.26
+AB,Alberta,Provinces,2025,Sep,0.25
+AB,Alberta,Provinces,2025,Dec,0.25
+AB,Calgary,City,2012,Sep,0.59
+AB,Calgary,City,2012,Dec,0.52
+AB,Calgary,City,2013,Mar,0.48
+AB,Calgary,City,2013,Jun,0.43
+AB,Calgary,City,2013,Sep,0.39
+AB,Calgary,City,2013,Dec,0.38
+AB,Calgary,City,2014,Mar,0.34
+AB,Calgary,City,2014,Jun,0.3
+AB,Calgary,City,2014,Sep,0.27
+AB,Calgary,City,2014,Dec,0.26
+AB,Calgary,City,2015,Mar,0.26
+AB,Calgary,City,2015,Jun,0.25
+AB,Calgary,City,2015,Sep,0.26
+AB,Calgary,City,2015,Dec,0.27
+AB,Calgary,City,2016,Mar,0.3
+AB,Calgary,City,2016,Jun,0.32
+AB,Calgary,City,2016,Sep,0.34
+AB,Calgary,City,2016,Dec,0.35
+AB,Calgary,City,2017,Mar,0.37
+AB,Calgary,City,2017,Jun,0.34
+AB,Calgary,City,2017,Sep,0.34
+AB,Calgary,City,2017,Dec,0.33
+AB,Calgary,City,2018,Mar,0.34
+AB,Calgary,City,2018,Jun,0.32
+AB,Calgary,City,2018,Sep,0.32
+AB,Calgary,City,2018,Dec,0.35
+AB,Calgary,City,2019,Mar,0.34
+AB,Calgary,City,2019,Jun,0.36
+AB,Calgary,City,2019,Sep,0.37
+AB,Calgary,City,2019,Dec,0.37
+AB,Calgary,City,2020,Mar,0.39
+AB,Calgary,City,2020,Jun,0.39
+AB,Calgary,City,2020,Sep,0.37
+AB,Calgary,City,2020,Dec,0.32
+AB,Calgary,City,2021,Mar,0.31
+AB,Calgary,City,2021,Jun,0.29
+AB,Calgary,City,2021,Sep,0.3
+AB,Calgary,City,2021,Dec,0.29
+AB,Calgary,City,2022,Mar,0.26
+AB,Calgary,City,2022,Jun,0.22
+AB,Calgary,City,2022,Sep,0.19
+AB,Calgary,City,2022,Dec,0.18
+AB,Calgary,City,2023,Mar,0.19
+AB,Calgary,City,2023,Jun,0.18
+AB,Calgary,City,2023,Sep,0.17
+AB,Calgary,City,2023,Dec,0.18
+AB,Calgary,City,2024,Mar,0.18
+AB,Calgary,City,2024,Jun,0.17
+AB,Calgary,City,2024,Sep,0.17
+AB,Calgary,City,2024,Dec,0.17
+AB,Calgary,City,2025,Mar,0.18
+AB,Calgary,City,2025,Jun,0.16
+AB,Calgary,City,2025,Sep,0.16
+AB,Calgary,City,2025,Dec,0.17
+AB,Edmonton,City,2012,Sep,0.6
+AB,Edmonton,City,2012,Dec,0.56
+AB,Edmonton,City,2013,Mar,0.53
+AB,Edmonton,City,2013,Jun,0.47
+AB,Edmonton,City,2013,Sep,0.46
+AB,Edmonton,City,2013,Dec,0.41
+AB,Edmonton,City,2014,Mar,0.44
+AB,Edmonton,City,2014,Jun,0.37
+AB,Edmonton,City,2014,Sep,0.34
+AB,Edmonton,City,2014,Dec,0.32
+AB,Edmonton,City,2015,Mar,0.33
+AB,Edmonton,City,2015,Jun,0.33
+AB,Edmonton,City,2015,Sep,0.34
+AB,Edmonton,City,2015,Dec,0.35
+AB,Edmonton,City,2016,Mar,0.4
+AB,Edmonton,City,2016,Jun,0.43
+AB,Edmonton,City,2016,Sep,0.5
+AB,Edmonton,City,2016,Dec,0.52
+AB,Edmonton,City,2017,Mar,0.54
+AB,Edmonton,City,2017,Jun,0.54
+AB,Edmonton,City,2017,Sep,0.54
+AB,Edmonton,City,2017,Dec,0.54
+AB,Edmonton,City,2018,Mar,0.53
+AB,Edmonton,City,2018,Jun,0.51
+AB,Edmonton,City,2018,Sep,0.51
+AB,Edmonton,City,2018,Dec,0.54
+AB,Edmonton,City,2019,Mar,0.55
+AB,Edmonton,City,2019,Jun,0.57
+AB,Edmonton,City,2019,Sep,0.54
+AB,Edmonton,City,2019,Dec,0.54
+AB,Edmonton,City,2020,Mar,0.55
+AB,Edmonton,City,2020,Jun,0.55
+AB,Edmonton,City,2020,Sep,0.53
+AB,Edmonton,City,2020,Dec,0.46
+AB,Edmonton,City,2021,Mar,0.47
+AB,Edmonton,City,2021,Jun,0.46
+AB,Edmonton,City,2021,Sep,0.43
+AB,Edmonton,City,2021,Dec,0.45
+AB,Edmonton,City,2022,Mar,0.42
+AB,Edmonton,City,2022,Jun,0.38
+AB,Edmonton,City,2022,Sep,0.35
+AB,Edmonton,City,2022,Dec,0.34
+AB,Edmonton,City,2023,Mar,0.35
+AB,Edmonton,City,2023,Jun,0.33
+AB,Edmonton,City,2023,Sep,0.32
+AB,Edmonton,City,2023,Dec,0.32
+AB,Edmonton,City,2024,Mar,0.34
+AB,Edmonton,City,2024,Jun,0.34
+AB,Edmonton,City,2024,Sep,0.33
+AB,Edmonton,City,2024,Dec,0.33
+AB,Edmonton,City,2025,Mar,0.34
+AB,Edmonton,City,2025,Jun,0.31
+AB,Edmonton,City,2025,Sep,0.29
+AB,Edmonton,City,2025,Dec,0.28
+BC,Abbotsford-Mission,City,2012,Sep,0.68
+BC,Abbotsford-Mission,City,2012,Dec,0.63
+BC,Abbotsford-Mission,City,2013,Mar,0.66
+BC,Abbotsford-Mission,City,2013,Jun,0.63
+BC,Abbotsford-Mission,City,2013,Sep,0.6
+BC,Abbotsford-Mission,City,2013,Dec,0.6
+BC,Abbotsford-Mission,City,2014,Mar,0.65
+BC,Abbotsford-Mission,City,2014,Jun,0.66
+BC,Abbotsford-Mission,City,2014,Sep,0.61
+BC,Abbotsford-Mission,City,2014,Dec,0.64
+BC,Abbotsford-Mission,City,2015,Mar,0.57
+BC,Abbotsford-Mission,City,2015,Jun,0.55
+BC,Abbotsford-Mission,City,2015,Sep,0.44
+BC,Abbotsford-Mission,City,2015,Dec,0.38
+BC,Abbotsford-Mission,City,2016,Mar,0.35
+BC,Abbotsford-Mission,City,2016,Jun,0.3
+BC,Abbotsford-Mission,City,2016,Sep,0.27
+BC,Abbotsford-Mission,City,2016,Dec,0.23
+BC,Abbotsford-Mission,City,2017,Mar,0.23
+BC,Abbotsford-Mission,City,2017,Jun,0.18
+BC,Abbotsford-Mission,City,2017,Sep,0.17
+BC,Abbotsford-Mission,City,2017,Dec,0.16
+BC,Abbotsford-Mission,City,2018,Mar,0.14
+BC,Abbotsford-Mission,City,2018,Jun,0.15
+BC,Abbotsford-Mission,City,2018,Sep,0.14
+BC,Abbotsford-Mission,City,2018,Dec,0.11
+BC,Abbotsford-Mission,City,2019,Mar,0.1
+BC,Abbotsford-Mission,City,2019,Jun,0.1
+BC,Abbotsford-Mission,City,2019,Sep,0.11
+BC,Abbotsford-Mission,City,2019,Dec,0.1
+BC,Abbotsford-Mission,City,2020,Mar,0.08
+BC,Abbotsford-Mission,City,2020,Jun,0.11
+BC,Abbotsford-Mission,City,2020,Sep,0.11
+BC,Abbotsford-Mission,City,2020,Dec,0.11
+BC,Abbotsford-Mission,City,2021,Mar,0.12
+BC,Abbotsford-Mission,City,2021,Jun,0.12
+BC,Abbotsford-Mission,City,2021,Sep,0.08
+BC,Abbotsford-Mission,City,2021,Dec,0.09
+BC,Abbotsford-Mission,City,2022,Mar,0.07
+BC,Abbotsford-Mission,City,2022,Jun,0.06
+BC,Abbotsford-Mission,City,2022,Sep,0.07
+BC,Abbotsford-Mission,City,2022,Dec,0.07
+BC,Abbotsford-Mission,City,2023,Mar,0.07
+BC,Abbotsford-Mission,City,2023,Jun,0.08
+BC,Abbotsford-Mission,City,2023,Sep,0.11
+BC,Abbotsford-Mission,City,2023,Dec,0.13
+BC,Abbotsford-Mission,City,2024,Mar,0.19
+BC,Abbotsford-Mission,City,2024,Jun,0.2
+BC,Abbotsford-Mission,City,2024,Sep,0.2
+BC,Abbotsford-Mission,City,2024,Dec,0.22
+BC,Abbotsford-Mission,City,2025,Mar,0.23
+BC,Abbotsford-Mission,City,2025,Jun,0.24
+BC,Abbotsford-Mission,City,2025,Sep,0.26
+BC,Abbotsford-Mission,City,2025,Dec,0.29
+BC,British Columbia,Provinces,2012,Sep,0.42
+BC,British Columbia,Provinces,2012,Dec,0.42
+BC,British Columbia,Provinces,2013,Mar,0.43
+BC,British Columbia,Provinces,2013,Jun,0.43
+BC,British Columbia,Provinces,2013,Sep,0.42
+BC,British Columbia,Provinces,2013,Dec,0.43
+BC,British Columbia,Provinces,2014,Mar,0.43
+BC,British Columbia,Provinces,2014,Jun,0.4
+BC,British Columbia,Provinces,2014,Sep,0.4
+BC,British Columbia,Provinces,2014,Dec,0.4
+BC,British Columbia,Provinces,2015,Mar,0.4
+BC,British Columbia,Provinces,2015,Jun,0.38
+BC,British Columbia,Provinces,2015,Sep,0.34
+BC,British Columbia,Provinces,2015,Dec,0.32
+BC,British Columbia,Provinces,2016,Mar,0.32
+BC,British Columbia,Provinces,2016,Jun,0.29
+BC,British Columbia,Provinces,2016,Sep,0.26
+BC,British Columbia,Provinces,2016,Dec,0.25
+BC,British Columbia,Provinces,2017,Mar,0.23
+BC,British Columbia,Provinces,2017,Jun,0.2
+BC,British Columbia,Provinces,2017,Sep,0.18
+BC,British Columbia,Provinces,2017,Dec,0.18
+BC,British Columbia,Provinces,2018,Mar,0.17
+BC,British Columbia,Provinces,2018,Jun,0.17
+BC,British Columbia,Provinces,2018,Sep,0.16
+BC,British Columbia,Provinces,2018,Dec,0.17
+BC,British Columbia,Provinces,2019,Mar,0.17
+BC,British Columbia,Provinces,2019,Jun,0.16
+BC,British Columbia,Provinces,2019,Sep,0.16
+BC,British Columbia,Provinces,2019,Dec,0.16
+BC,British Columbia,Provinces,2020,Mar,0.17
+BC,British Columbia,Provinces,2020,Jun,0.18
+BC,British Columbia,Provinces,2020,Sep,0.18
+BC,British Columbia,Provinces,2020,Dec,0.16
+BC,British Columbia,Provinces,2021,Mar,0.16
+BC,British Columbia,Provinces,2021,Jun,0.14
+BC,British Columbia,Provinces,2021,Sep,0.13
+BC,British Columbia,Provinces,2021,Dec,0.13
+BC,British Columbia,Provinces,2022,Mar,0.12
+BC,British Columbia,Provinces,2022,Jun,0.11
+BC,British Columbia,Provinces,2022,Sep,0.1
+BC,British Columbia,Provinces,2022,Dec,0.1
+BC,British Columbia,Provinces,2023,Mar,0.11
+BC,British Columbia,Provinces,2023,Jun,0.11
+BC,British Columbia,Provinces,2023,Sep,0.11
+BC,British Columbia,Provinces,2023,Dec,0.13
+BC,British Columbia,Provinces,2024,Mar,0.15
+BC,British Columbia,Provinces,2024,Jun,0.16
+BC,British Columbia,Provinces,2024,Sep,0.16
+BC,British Columbia,Provinces,2024,Dec,0.17
+BC,British Columbia,Provinces,2025,Mar,0.19
+BC,British Columbia,Provinces,2025,Jun,0.19
+BC,British Columbia,Provinces,2025,Sep,0.19
+BC,British Columbia,Provinces,2025,Dec,0.21
+BC,Kelowna,City,2012,Sep,0.68
+BC,Kelowna,City,2012,Dec,0.63
+BC,Kelowna,City,2013,Mar,0.55
+BC,Kelowna,City,2013,Jun,0.64
+BC,Kelowna,City,2013,Sep,0.58
+BC,Kelowna,City,2013,Dec,0.59
+BC,Kelowna,City,2014,Mar,0.61
+BC,Kelowna,City,2014,Jun,0.55
+BC,Kelowna,City,2014,Sep,0.56
+BC,Kelowna,City,2014,Dec,0.47
+BC,Kelowna,City,2015,Mar,0.54
+BC,Kelowna,City,2015,Jun,0.51
+BC,Kelowna,City,2015,Sep,0.43
+BC,Kelowna,City,2015,Dec,0.38
+BC,Kelowna,City,2016,Mar,0.38
+BC,Kelowna,City,2016,Jun,0.34
+BC,Kelowna,City,2016,Sep,0.35
+BC,Kelowna,City,2016,Dec,0.37
+BC,Kelowna,City,2017,Mar,0.33
+BC,Kelowna,City,2017,Jun,0.28
+BC,Kelowna,City,2017,Sep,0.26
+BC,Kelowna,City,2017,Dec,0.21
+BC,Kelowna,City,2018,Mar,0.19
+BC,Kelowna,City,2018,Jun,0.21
+BC,Kelowna,City,2018,Sep,0.2
+BC,Kelowna,City,2018,Dec,0.21
+BC,Kelowna,City,2019,Mar,0.22
+BC,Kelowna,City,2019,Jun,0.2
+BC,Kelowna,City,2019,Sep,0.19
+BC,Kelowna,City,2019,Dec,0.18
+BC,Kelowna,City,2020,Mar,0.19
+BC,Kelowna,City,2020,Jun,0.21
+BC,Kelowna,City,2020,Sep,0.21
+BC,Kelowna,City,2020,Dec,0.19
+BC,Kelowna,City,2021,Mar,0.21
+BC,Kelowna,City,2021,Jun,0.16
+BC,Kelowna,City,2021,Sep,0.15
+BC,Kelowna,City,2021,Dec,0.15
+BC,Kelowna,City,2022,Mar,0.14
+BC,Kelowna,City,2022,Jun,0.1
+BC,Kelowna,City,2022,Sep,0.1
+BC,Kelowna,City,2022,Dec,0.1
+BC,Kelowna,City,2023,Mar,0.13
+BC,Kelowna,City,2023,Jun,0.12
+BC,Kelowna,City,2023,Sep,0.13
+BC,Kelowna,City,2023,Dec,0.13
+BC,Kelowna,City,2024,Mar,0.14
+BC,Kelowna,City,2024,Jun,0.18
+BC,Kelowna,City,2024,Sep,0.2
+BC,Kelowna,City,2024,Dec,0.17
+BC,Kelowna,City,2025,Mar,0.18
+BC,Kelowna,City,2025,Jun,0.19
+BC,Kelowna,City,2025,Sep,0.18
+BC,Kelowna,City,2025,Dec,0.21
+BC,Vancouver,City,2012,Sep,0.29
+BC,Vancouver,City,2012,Dec,0.29
+BC,Vancouver,City,2013,Mar,0.31
+BC,Vancouver,City,2013,Jun,0.31
+BC,Vancouver,City,2013,Sep,0.31
+BC,Vancouver,City,2013,Dec,0.31
+BC,Vancouver,City,2014,Mar,0.31
+BC,Vancouver,City,2014,Jun,0.3
+BC,Vancouver,City,2014,Sep,0.3
+BC,Vancouver,City,2014,Dec,0.29
+BC,Vancouver,City,2015,Mar,0.29
+BC,Vancouver,City,2015,Jun,0.28
+BC,Vancouver,City,2015,Sep,0.25
+BC,Vancouver,City,2015,Dec,0.23
+BC,Vancouver,City,2016,Mar,0.23
+BC,Vancouver,City,2016,Jun,0.2
+BC,Vancouver,City,2016,Sep,0.17
+BC,Vancouver,City,2016,Dec,0.15
+BC,Vancouver,City,2017,Mar,0.14
+BC,Vancouver,City,2017,Jun,0.13
+BC,Vancouver,City,2017,Sep,0.11
+BC,Vancouver,City,2017,Dec,0.11
+BC,Vancouver,City,2018,Mar,0.11
+BC,Vancouver,City,2018,Jun,0.1
+BC,Vancouver,City,2018,Sep,0.11
+BC,Vancouver,City,2018,Dec,0.11
+BC,Vancouver,City,2019,Mar,0.12
+BC,Vancouver,City,2019,Jun,0.12
+BC,Vancouver,City,2019,Sep,0.12
+BC,Vancouver,City,2019,Dec,0.12
+BC,Vancouver,City,2020,Mar,0.13
+BC,Vancouver,City,2020,Jun,0.15
+BC,Vancouver,City,2020,Sep,0.15
+BC,Vancouver,City,2020,Dec,0.13
+BC,Vancouver,City,2021,Mar,0.14
+BC,Vancouver,City,2021,Jun,0.12
+BC,Vancouver,City,2021,Sep,0.11
+BC,Vancouver,City,2021,Dec,0.1
+BC,Vancouver,City,2022,Mar,0.1
+BC,Vancouver,City,2022,Jun,0.09
+BC,Vancouver,City,2022,Sep,0.08
+BC,Vancouver,City,2022,Dec,0.08
+BC,Vancouver,City,2023,Mar,0.08
+BC,Vancouver,City,2023,Jun,0.09
+BC,Vancouver,City,2023,Sep,0.1
+BC,Vancouver,City,2023,Dec,0.12
+BC,Vancouver,City,2024,Mar,0.13
+BC,Vancouver,City,2024,Jun,0.15
+BC,Vancouver,City,2024,Sep,0.14
+BC,Vancouver,City,2024,Dec,0.16
+BC,Vancouver,City,2025,Mar,0.17
+BC,Vancouver,City,2025,Jun,0.18
+BC,Vancouver,City,2025,Sep,0.18
+BC,Vancouver,City,2025,Dec,0.21
+BC,Victoria,City,2012,Sep,0.31
+BC,Victoria,City,2012,Dec,0.35
+BC,Victoria,City,2013,Mar,0.39
+BC,Victoria,City,2013,Jun,0.36
+BC,Victoria,City,2013,Sep,0.36
+BC,Victoria,City,2013,Dec,0.36
+BC,Victoria,City,2014,Mar,0.39
+BC,Victoria,City,2014,Jun,0.37
+BC,Victoria,City,2014,Sep,0.35
+BC,Victoria,City,2014,Dec,0.36
+BC,Victoria,City,2015,Mar,0.35
+BC,Victoria,City,2015,Jun,0.31
+BC,Victoria,City,2015,Sep,0.29
+BC,Victoria,City,2015,Dec,0.29
+BC,Victoria,City,2016,Mar,0.29
+BC,Victoria,City,2016,Jun,0.29
+BC,Victoria,City,2016,Sep,0.24
+BC,Victoria,City,2016,Dec,0.22
+BC,Victoria,City,2017,Mar,0.22
+BC,Victoria,City,2017,Jun,0.19
+BC,Victoria,City,2017,Sep,0.13
+BC,Victoria,City,2017,Dec,0.12
+BC,Victoria,City,2018,Mar,0.12
+BC,Victoria,City,2018,Jun,0.13
+BC,Victoria,City,2018,Sep,0.12
+BC,Victoria,City,2018,Dec,0.12
+BC,Victoria,City,2019,Mar,0.13
+BC,Victoria,City,2019,Jun,0.12
+BC,Victoria,City,2019,Sep,0.11
+BC,Victoria,City,2019,Dec,0.11
+BC,Victoria,City,2020,Mar,0.11
+BC,Victoria,City,2020,Jun,0.11
+BC,Victoria,City,2020,Sep,0.12
+BC,Victoria,City,2020,Dec,0.12
+BC,Victoria,City,2021,Mar,0.1
+BC,Victoria,City,2021,Jun,0.08
+BC,Victoria,City,2021,Sep,0.09
+BC,Victoria,City,2021,Dec,0.09
+BC,Victoria,City,2022,Mar,0.08
+BC,Victoria,City,2022,Jun,0.08
+BC,Victoria,City,2022,Sep,0.06
+BC,Victoria,City,2022,Dec,0.08
+BC,Victoria,City,2023,Mar,0.07
+BC,Victoria,City,2023,Jun,0.09
+BC,Victoria,City,2023,Sep,0.1
+BC,Victoria,City,2023,Dec,0.08
+BC,Victoria,City,2024,Mar,0.07
+BC,Victoria,City,2024,Jun,0.1
+BC,Victoria,City,2024,Sep,0.1
+BC,Victoria,City,2024,Dec,0.11
+BC,Victoria,City,2025,Mar,0.09
+BC,Victoria,City,2025,Jun,0.1
+BC,Victoria,City,2025,Sep,0.09
+BC,Victoria,City,2025,Dec,0.1
+MB,Manitoba,Provinces,2012,Sep,0.25
+MB,Manitoba,Provinces,2012,Dec,0.27
+MB,Manitoba,Provinces,2013,Mar,0.28
+MB,Manitoba,Provinces,2013,Jun,0.26
+MB,Manitoba,Provinces,2013,Sep,0.28
+MB,Manitoba,Provinces,2013,Dec,0.28
+MB,Manitoba,Provinces,2014,Mar,0.28
+MB,Manitoba,Provinces,2014,Jun,0.25
+MB,Manitoba,Provinces,2014,Sep,0.24
+MB,Manitoba,Provinces,2014,Dec,0.27
+MB,Manitoba,Provinces,2015,Mar,0.31
+MB,Manitoba,Provinces,2015,Jun,0.3
+MB,Manitoba,Provinces,2015,Sep,0.29
+MB,Manitoba,Provinces,2015,Dec,0.33
+MB,Manitoba,Provinces,2016,Mar,0.34
+MB,Manitoba,Provinces,2016,Jun,0.35
+MB,Manitoba,Provinces,2016,Sep,0.34
+MB,Manitoba,Provinces,2016,Dec,0.35
+MB,Manitoba,Provinces,2017,Mar,0.36
+MB,Manitoba,Provinces,2017,Jun,0.35
+MB,Manitoba,Provinces,2017,Sep,0.33
+MB,Manitoba,Provinces,2017,Dec,0.3
+MB,Manitoba,Provinces,2018,Mar,0.3
+MB,Manitoba,Provinces,2018,Jun,0.31
+MB,Manitoba,Provinces,2018,Sep,0.32
+MB,Manitoba,Provinces,2018,Dec,0.35
+MB,Manitoba,Provinces,2019,Mar,0.35
+MB,Manitoba,Provinces,2019,Jun,0.34
+MB,Manitoba,Provinces,2019,Sep,0.34
+MB,Manitoba,Provinces,2019,Dec,0.36
+MB,Manitoba,Provinces,2020,Mar,0.36
+MB,Manitoba,Provinces,2020,Jun,0.37
+MB,Manitoba,Provinces,2020,Sep,0.35
+MB,Manitoba,Provinces,2020,Dec,0.3
+MB,Manitoba,Provinces,2021,Mar,0.29
+MB,Manitoba,Provinces,2021,Jun,0.25
+MB,Manitoba,Provinces,2021,Sep,0.23
+MB,Manitoba,Provinces,2021,Dec,0.23
+MB,Manitoba,Provinces,2022,Mar,0.22
+MB,Manitoba,Provinces,2022,Jun,0.2
+MB,Manitoba,Provinces,2022,Sep,0.2
+MB,Manitoba,Provinces,2022,Dec,0.2
+MB,Manitoba,Provinces,2023,Mar,0.21
+MB,Manitoba,Provinces,2023,Jun,0.2
+MB,Manitoba,Provinces,2023,Sep,0.22
+MB,Manitoba,Provinces,2023,Dec,0.22
+MB,Manitoba,Provinces,2024,Mar,0.24
+MB,Manitoba,Provinces,2024,Jun,0.23
+MB,Manitoba,Provinces,2024,Sep,0.25
+MB,Manitoba,Provinces,2024,Dec,0.26
+MB,Manitoba,Provinces,2025,Mar,0.27
+MB,Manitoba,Provinces,2025,Jun,0.26
+MB,Manitoba,Provinces,2025,Sep,0.26
+MB,Manitoba,Provinces,2025,Dec,0.28
+MB,Winnipeg,City,2012,Sep,0.2
+MB,Winnipeg,City,2012,Dec,0.22
+MB,Winnipeg,City,2013,Mar,0.23
+MB,Winnipeg,City,2013,Jun,0.21
+MB,Winnipeg,City,2013,Sep,0.23
+MB,Winnipeg,City,2013,Dec,0.22
+MB,Winnipeg,City,2014,Mar,0.23
+MB,Winnipeg,City,2014,Jun,0.2
+MB,Winnipeg,City,2014,Sep,0.2
+MB,Winnipeg,City,2014,Dec,0.21
+MB,Winnipeg,City,2015,Mar,0.24
+MB,Winnipeg,City,2015,Jun,0.23
+MB,Winnipeg,City,2015,Sep,0.22
+MB,Winnipeg,City,2015,Dec,0.26
+MB,Winnipeg,City,2016,Mar,0.27
+MB,Winnipeg,City,2016,Jun,0.29
+MB,Winnipeg,City,2016,Sep,0.29
+MB,Winnipeg,City,2016,Dec,0.29
+MB,Winnipeg,City,2017,Mar,0.29
+MB,Winnipeg,City,2017,Jun,0.27
+MB,Winnipeg,City,2017,Sep,0.26
+MB,Winnipeg,City,2017,Dec,0.24
+MB,Winnipeg,City,2018,Mar,0.24
+MB,Winnipeg,City,2018,Jun,0.26
+MB,Winnipeg,City,2018,Sep,0.25
+MB,Winnipeg,City,2018,Dec,0.28
+MB,Winnipeg,City,2019,Mar,0.28
+MB,Winnipeg,City,2019,Jun,0.27
+MB,Winnipeg,City,2019,Sep,0.29
+MB,Winnipeg,City,2019,Dec,0.31
+MB,Winnipeg,City,2020,Mar,0.32
+MB,Winnipeg,City,2020,Jun,0.32
+MB,Winnipeg,City,2020,Sep,0.29
+MB,Winnipeg,City,2020,Dec,0.24
+MB,Winnipeg,City,2021,Mar,0.24
+MB,Winnipeg,City,2021,Jun,0.21
+MB,Winnipeg,City,2021,Sep,0.2
+MB,Winnipeg,City,2021,Dec,0.19
+MB,Winnipeg,City,2022,Mar,0.19
+MB,Winnipeg,City,2022,Jun,0.17
+MB,Winnipeg,City,2022,Sep,0.17
+MB,Winnipeg,City,2022,Dec,0.17
+MB,Winnipeg,City,2023,Mar,0.18
+MB,Winnipeg,City,2023,Jun,0.18
+MB,Winnipeg,City,2023,Sep,0.18
+MB,Winnipeg,City,2023,Dec,0.2
+MB,Winnipeg,City,2024,Mar,0.21
+MB,Winnipeg,City,2024,Jun,0.2
+MB,Winnipeg,City,2024,Sep,0.22
+MB,Winnipeg,City,2024,Dec,0.23
+MB,Winnipeg,City,2025,Mar,0.25
+MB,Winnipeg,City,2025,Jun,0.23
+MB,Winnipeg,City,2025,Sep,0.23
+MB,Winnipeg,City,2025,Dec,0.25
+NB,New Brunswick,Provinces,2012,Sep,0.63
+NB,New Brunswick,Provinces,2012,Dec,0.63
+NB,New Brunswick,Provinces,2013,Mar,0.65
+NB,New Brunswick,Provinces,2013,Jun,0.6
+NB,New Brunswick,Provinces,2013,Sep,0.61
+NB,New Brunswick,Provinces,2013,Dec,0.68
+NB,New Brunswick,Provinces,2014,Mar,0.72
+NB,New Brunswick,Provinces,2014,Jun,0.67
+NB,New Brunswick,Provinces,2014,Sep,0.72
+NB,New Brunswick,Provinces,2014,Dec,0.72
+NB,New Brunswick,Provinces,2015,Mar,0.79
+NB,New Brunswick,Provinces,2015,Jun,0.8
+NB,New Brunswick,Provinces,2015,Sep,0.81
+NB,New Brunswick,Provinces,2015,Dec,0.79
+NB,New Brunswick,Provinces,2016,Mar,0.82
+NB,New Brunswick,Provinces,2016,Jun,0.78
+NB,New Brunswick,Provinces,2016,Sep,0.84
+NB,New Brunswick,Provinces,2016,Dec,0.79
+NB,New Brunswick,Provinces,2017,Mar,0.78
+NB,New Brunswick,Provinces,2017,Jun,0.73
+NB,New Brunswick,Provinces,2017,Sep,0.71
+NB,New Brunswick,Provinces,2017,Dec,0.66
+NB,New Brunswick,Provinces,2018,Mar,0.65
+NB,New Brunswick,Provinces,2018,Jun,0.59
+NB,New Brunswick,Provinces,2018,Sep,0.58
+NB,New Brunswick,Provinces,2018,Dec,0.62
+NB,New Brunswick,Provinces,2019,Mar,0.63
+NB,New Brunswick,Provinces,2019,Jun,0.6
+NB,New Brunswick,Provinces,2019,Sep,0.57
+NB,New Brunswick,Provinces,2019,Dec,0.57
+NB,New Brunswick,Provinces,2020,Mar,0.57
+NB,New Brunswick,Provinces,2020,Jun,0.54
+NB,New Brunswick,Provinces,2020,Sep,0.52
+NB,New Brunswick,Provinces,2020,Dec,0.43
+NB,New Brunswick,Provinces,2021,Mar,0.44
+NB,New Brunswick,Provinces,2021,Jun,0.37
+NB,New Brunswick,Provinces,2021,Sep,0.3
+NB,New Brunswick,Provinces,2021,Dec,0.27
+NB,New Brunswick,Provinces,2022,Mar,0.25
+NB,New Brunswick,Provinces,2022,Jun,0.23
+NB,New Brunswick,Provinces,2022,Sep,0.23
+NB,New Brunswick,Provinces,2022,Dec,0.23
+NB,New Brunswick,Provinces,2023,Mar,0.23
+NB,New Brunswick,Provinces,2023,Jun,0.21
+NB,New Brunswick,Provinces,2023,Sep,0.27
+NB,New Brunswick,Provinces,2023,Dec,0.31
+NB,New Brunswick,Provinces,2024,Mar,0.31
+NB,New Brunswick,Provinces,2024,Jun,0.3
+NB,New Brunswick,Provinces,2024,Sep,0.27
+NB,New Brunswick,Provinces,2024,Dec,0.26
+NB,New Brunswick,Provinces,2025,Mar,0.26
+NB,New Brunswick,Provinces,2025,Jun,0.23
+NB,New Brunswick,Provinces,2025,Sep,0.24
+NB,New Brunswick,Provinces,2025,Dec,0.28
+NB,Saint John,City,2012,Sep,0.5
+NB,Saint John,City,2012,Dec,0.5
+NB,Saint John,City,2013,Mar,0.56
+NB,Saint John,City,2013,Jun,0.65
+NB,Saint John,City,2013,Sep,0.62
+NB,Saint John,City,2013,Dec,0.8
+NB,Saint John,City,2014,Mar,0.76
+NB,Saint John,City,2014,Jun,0.87
+NB,Saint John,City,2014,Sep,0.86
+NB,Saint John,City,2014,Dec,0.75
+NB,Saint John,City,2015,Mar,0.83
+NB,Saint John,City,2015,Jun,0.85
+NB,Saint John,City,2015,Sep,0.83
+NB,Saint John,City,2015,Dec,0.85
+NB,Saint John,City,2016,Mar,0.88
+NB,Saint John,City,2016,Jun,0.76
+NB,Saint John,City,2016,Sep,0.79
+NB,Saint John,City,2016,Dec,0.86
+NB,Saint John,City,2017,Mar,0.72
+NB,Saint John,City,2017,Jun,0.76
+NB,Saint John,City,2017,Sep,0.73
+NB,Saint John,City,2017,Dec,0.72
+NB,Saint John,City,2018,Mar,0.68
+NB,Saint John,City,2018,Jun,0.65
+NB,Saint John,City,2018,Sep,0.58
+NB,Saint John,City,2018,Dec,0.6
+NB,Saint John,City,2019,Mar,0.55
+NB,Saint John,City,2019,Jun,0.55
+NB,Saint John,City,2019,Sep,0.53
+NB,Saint John,City,2019,Dec,0.51
+NB,Saint John,City,2020,Mar,0.52
+NB,Saint John,City,2020,Jun,0.5
+NB,Saint John,City,2020,Sep,0.43
+NB,Saint John,City,2020,Dec,0.34
+NB,Saint John,City,2021,Mar,0.36
+NB,Saint John,City,2021,Jun,0.33
+NB,Saint John,City,2021,Sep,0.25
+NB,Saint John,City,2021,Dec,0.18
+NB,Saint John,City,2022,Mar,0.22
+NB,Saint John,City,2022,Jun,0.2
+NB,Saint John,City,2022,Sep,0.17
+NB,Saint John,City,2022,Dec,0.22
+NB,Saint John,City,2023,Mar,0.18
+NB,Saint John,City,2023,Jun,0.19
+NB,Saint John,City,2023,Sep,0.15
+NB,Saint John,City,2023,Dec,0.17
+NB,Saint John,City,2024,Mar,0.17
+NB,Saint John,City,2024,Jun,0.17
+NB,Saint John,City,2024,Sep,0.19
+NB,Saint John,City,2024,Dec,0.24
+NB,Saint John,City,2025,Mar,0.2
+NB,Saint John,City,2025,Jun,0.16
+NB,Saint John,City,2025,Sep,0.2
+NB,Saint John,City,2025,Dec,0.21
+NFLD,Newfoundland,Provinces,2012,Sep,0.24
+NFLD,Newfoundland,Provinces,2012,Dec,0.22
+NFLD,Newfoundland,Provinces,2013,Mar,0.25
+NFLD,Newfoundland,Provinces,2013,Jun,0.19
+NFLD,Newfoundland,Provinces,2013,Sep,0.2
+NFLD,Newfoundland,Provinces,2013,Dec,0.22
+NFLD,Newfoundland,Provinces,2014,Mar,0.23
+NFLD,Newfoundland,Provinces,2014,Jun,0.25
+NFLD,Newfoundland,Provinces,2014,Sep,0.26
+NFLD,Newfoundland,Provinces,2014,Dec,0.28
+NFLD,Newfoundland,Provinces,2015,Mar,0.37
+NFLD,Newfoundland,Provinces,2015,Jun,0.37
+NFLD,Newfoundland,Provinces,2015,Sep,0.37
+NFLD,Newfoundland,Provinces,2015,Dec,0.41
+NFLD,Newfoundland,Provinces,2016,Mar,0.45
+NFLD,Newfoundland,Provinces,2016,Jun,0.46
+NFLD,Newfoundland,Provinces,2016,Sep,0.49
+NFLD,Newfoundland,Provinces,2016,Dec,0.46
+NFLD,Newfoundland,Provinces,2017,Mar,0.47
+NFLD,Newfoundland,Provinces,2017,Jun,0.47
+NFLD,Newfoundland,Provinces,2017,Sep,0.46
+NFLD,Newfoundland,Provinces,2017,Dec,0.52
+NFLD,Newfoundland,Provinces,2018,Mar,0.56
+NFLD,Newfoundland,Provinces,2018,Jun,0.6
+NFLD,Newfoundland,Provinces,2018,Sep,0.6
+NFLD,Newfoundland,Provinces,2018,Dec,0.62
+NFLD,Newfoundland,Provinces,2019,Mar,0.64
+NFLD,Newfoundland,Provinces,2019,Jun,0.64
+NFLD,Newfoundland,Provinces,2019,Sep,0.64
+NFLD,Newfoundland,Provinces,2019,Dec,0.65
+NFLD,Newfoundland,Provinces,2020,Mar,0.66
+NFLD,Newfoundland,Provinces,2020,Jun,0.68
+NFLD,Newfoundland,Provinces,2020,Sep,0.63
+NFLD,Newfoundland,Provinces,2020,Dec,0.5
+NFLD,Newfoundland,Provinces,2021,Mar,0.51
+NFLD,Newfoundland,Provinces,2021,Jun,0.46
+NFLD,Newfoundland,Provinces,2021,Sep,0.44
+NFLD,Newfoundland,Provinces,2021,Dec,0.46
+NFLD,Newfoundland,Provinces,2022,Mar,0.4
+NFLD,Newfoundland,Provinces,2022,Jun,0.35
+NFLD,Newfoundland,Provinces,2022,Sep,0.31
+NFLD,Newfoundland,Provinces,2022,Dec,0.34
+NFLD,Newfoundland,Provinces,2023,Mar,0.37
+NFLD,Newfoundland,Provinces,2023,Jun,0.33
+NFLD,Newfoundland,Provinces,2023,Sep,0.32
+NFLD,Newfoundland,Provinces,2023,Dec,0.35
+NFLD,Newfoundland,Provinces,2024,Mar,0.35
+NFLD,Newfoundland,Provinces,2024,Jun,0.34
+NFLD,Newfoundland,Provinces,2024,Sep,0.37
+NFLD,Newfoundland,Provinces,2024,Dec,0.38
+NFLD,Newfoundland,Provinces,2025,Mar,0.38
+NFLD,Newfoundland,Provinces,2025,Jun,0.33
+NFLD,Newfoundland,Provinces,2025,Sep,0.3
+NFLD,Newfoundland,Provinces,2025,Dec,0.3
+NFLD,St. John's,City,2012,Sep,0.18
+NFLD,St. John's,City,2012,Dec,0.18
+NFLD,St. John's,City,2013,Mar,0.19
+NFLD,St. John's,City,2013,Jun,0.12
+NFLD,St. John's,City,2013,Sep,0.12
+NFLD,St. John's,City,2013,Dec,0.15
+NFLD,St. John's,City,2014,Mar,0.17
+NFLD,St. John's,City,2014,Jun,0.2
+NFLD,St. John's,City,2014,Sep,0.22
+NFLD,St. John's,City,2014,Dec,0.24
+NFLD,St. John's,City,2015,Mar,0.26
+NFLD,St. John's,City,2015,Jun,0.27
+NFLD,St. John's,City,2015,Sep,0.27
+NFLD,St. John's,City,2015,Dec,0.31
+NFLD,St. John's,City,2016,Mar,0.33
+NFLD,St. John's,City,2016,Jun,0.32
+NFLD,St. John's,City,2016,Sep,0.32
+NFLD,St. John's,City,2016,Dec,0.32
+NFLD,St. John's,City,2017,Mar,0.37
+NFLD,St. John's,City,2017,Jun,0.34
+NFLD,St. John's,City,2017,Sep,0.34
+NFLD,St. John's,City,2017,Dec,0.42
+NFLD,St. John's,City,2018,Mar,0.45
+NFLD,St. John's,City,2018,Jun,0.52
+NFLD,St. John's,City,2018,Sep,0.5
+NFLD,St. John's,City,2018,Dec,0.49
+NFLD,St. John's,City,2019,Mar,0.5
+NFLD,St. John's,City,2019,Jun,0.49
+NFLD,St. John's,City,2019,Sep,0.48
+NFLD,St. John's,City,2019,Dec,0.5
+NFLD,St. John's,City,2020,Mar,0.5
+NFLD,St. John's,City,2020,Jun,0.5
+NFLD,St. John's,City,2020,Sep,0.45
+NFLD,St. John's,City,2020,Dec,0.36
+NFLD,St. John's,City,2021,Mar,0.37
+NFLD,St. John's,City,2021,Jun,0.33
+NFLD,St. John's,City,2021,Sep,0.32
+NFLD,St. John's,City,2021,Dec,0.32
+NFLD,St. John's,City,2022,Mar,0.28
+NFLD,St. John's,City,2022,Jun,0.24
+NFLD,St. John's,City,2022,Sep,0.23
+NFLD,St. John's,City,2022,Dec,0.26
+NFLD,St. John's,City,2023,Mar,0.3
+NFLD,St. John's,City,2023,Jun,0.24
+NFLD,St. John's,City,2023,Sep,0.25
+NFLD,St. John's,City,2023,Dec,0.27
+NFLD,St. John's,City,2024,Mar,0.27
+NFLD,St. John's,City,2024,Jun,0.25
+NFLD,St. John's,City,2024,Sep,0.28
+NFLD,St. John's,City,2024,Dec,0.29
+NFLD,St. John's,City,2025,Mar,0.24
+NFLD,St. John's,City,2025,Jun,0.22
+NFLD,St. John's,City,2025,Sep,0.2
+NFLD,St. John's,City,2025,Dec,0.21
+NS,Halifax,City,2012,Sep,0.37
+NS,Halifax,City,2012,Dec,0.36
+NS,Halifax,City,2013,Mar,0.36
+NS,Halifax,City,2013,Jun,0.37
+NS,Halifax,City,2013,Sep,0.38
+NS,Halifax,City,2013,Dec,0.44
+NS,Halifax,City,2014,Mar,0.43
+NS,Halifax,City,2014,Jun,0.47
+NS,Halifax,City,2014,Sep,0.47
+NS,Halifax,City,2014,Dec,0.49
+NS,Halifax,City,2015,Mar,0.49
+NS,Halifax,City,2015,Jun,0.49
+NS,Halifax,City,2015,Sep,0.5
+NS,Halifax,City,2015,Dec,0.49
+NS,Halifax,City,2016,Mar,0.51
+NS,Halifax,City,2016,Jun,0.54
+NS,Halifax,City,2016,Sep,0.54
+NS,Halifax,City,2016,Dec,0.54
+NS,Halifax,City,2017,Mar,0.5
+NS,Halifax,City,2017,Jun,0.47
+NS,Halifax,City,2017,Sep,0.47
+NS,Halifax,City,2017,Dec,0.44
+NS,Halifax,City,2018,Mar,0.48
+NS,Halifax,City,2018,Jun,0.45
+NS,Halifax,City,2018,Sep,0.41
+NS,Halifax,City,2018,Dec,0.39
+NS,Halifax,City,2019,Mar,0.37
+NS,Halifax,City,2019,Jun,0.35
+NS,Halifax,City,2019,Sep,0.35
+NS,Halifax,City,2019,Dec,0.34
+NS,Halifax,City,2020,Mar,0.29
+NS,Halifax,City,2020,Jun,0.29
+NS,Halifax,City,2020,Sep,0.3
+NS,Halifax,City,2020,Dec,0.24
+NS,Halifax,City,2021,Mar,0.23
+NS,Halifax,City,2021,Jun,0.21
+NS,Halifax,City,2021,Sep,0.19
+NS,Halifax,City,2021,Dec,0.16
+NS,Halifax,City,2022,Mar,0.14
+NS,Halifax,City,2022,Jun,0.13
+NS,Halifax,City,2022,Sep,0.14
+NS,Halifax,City,2022,Dec,0.12
+NS,Halifax,City,2023,Mar,0.12
+NS,Halifax,City,2023,Jun,0.11
+NS,Halifax,City,2023,Sep,0.11
+NS,Halifax,City,2023,Dec,0.13
+NS,Halifax,City,2024,Mar,0.14
+NS,Halifax,City,2024,Jun,0.15
+NS,Halifax,City,2024,Sep,0.18
+NS,Halifax,City,2024,Dec,0.18
+NS,Halifax,City,2025,Mar,0.18
+NS,Halifax,City,2025,Jun,0.16
+NS,Halifax,City,2025,Sep,0.16
+NS,Halifax,City,2025,Dec,0.16
+NS,Moncton,City,2012,Sep,0.64
+NS,Moncton,City,2012,Dec,0.64
+NS,Moncton,City,2013,Mar,0.67
+NS,Moncton,City,2013,Jun,0.53
+NS,Moncton,City,2013,Sep,0.57
+NS,Moncton,City,2013,Dec,0.65
+NS,Moncton,City,2014,Mar,0.69
+NS,Moncton,City,2014,Jun,0.59
+NS,Moncton,City,2014,Sep,0.68
+NS,Moncton,City,2014,Dec,0.7
+NS,Moncton,City,2015,Mar,0.74
+NS,Moncton,City,2015,Jun,0.82
+NS,Moncton,City,2015,Sep,0.8
+NS,Moncton,City,2015,Dec,0.83
+NS,Moncton,City,2016,Mar,0.87
+NS,Moncton,City,2016,Jun,0.85
+NS,Moncton,City,2016,Sep,0.84
+NS,Moncton,City,2016,Dec,0.71
+NS,Moncton,City,2017,Mar,0.7
+NS,Moncton,City,2017,Jun,0.73
+NS,Moncton,City,2017,Sep,0.71
+NS,Moncton,City,2017,Dec,0.63
+NS,Moncton,City,2018,Mar,0.61
+NS,Moncton,City,2018,Jun,0.59
+NS,Moncton,City,2018,Sep,0.61
+NS,Moncton,City,2018,Dec,0.61
+NS,Moncton,City,2019,Mar,0.61
+NS,Moncton,City,2019,Jun,0.5
+NS,Moncton,City,2019,Sep,0.5
+NS,Moncton,City,2019,Dec,0.48
+NS,Moncton,City,2020,Mar,0.45
+NS,Moncton,City,2020,Jun,0.43
+NS,Moncton,City,2020,Sep,0.41
+NS,Moncton,City,2020,Dec,0.36
+NS,Moncton,City,2021,Mar,0.33
+NS,Moncton,City,2021,Jun,0.29
+NS,Moncton,City,2021,Sep,0.21
+NS,Moncton,City,2021,Dec,0.19
+NS,Moncton,City,2022,Mar,0.19
+NS,Moncton,City,2022,Jun,0.15
+NS,Moncton,City,2022,Sep,0.16
+NS,Moncton,City,2022,Dec,0.15
+NS,Moncton,City,2023,Mar,0.13
+NS,Moncton,City,2023,Jun,0.11
+NS,Moncton,City,2023,Sep,0.16
+NS,Moncton,City,2023,Dec,0.21
+NS,Moncton,City,2024,Mar,0.25
+NS,Moncton,City,2024,Jun,0.26
+NS,Moncton,City,2024,Sep,0.23
+NS,Moncton,City,2024,Dec,0.18
+NS,Moncton,City,2025,Mar,0.17
+NS,Moncton,City,2025,Jun,0.16
+NS,Moncton,City,2025,Sep,0.19
+NS,Moncton,City,2025,Dec,0.21
+NS,Nova Scotia,Provinces,2012,Sep,0.53
+NS,Nova Scotia,Provinces,2012,Dec,0.53
+NS,Nova Scotia,Provinces,2013,Mar,0.55
+NS,Nova Scotia,Provinces,2013,Jun,0.56
+NS,Nova Scotia,Provinces,2013,Sep,0.58
+NS,Nova Scotia,Provinces,2013,Dec,0.62
+NS,Nova Scotia,Provinces,2014,Mar,0.65
+NS,Nova Scotia,Provinces,2014,Jun,0.65
+NS,Nova Scotia,Provinces,2014,Sep,0.67
+NS,Nova Scotia,Provinces,2014,Dec,0.68
+NS,Nova Scotia,Provinces,2015,Mar,0.7
+NS,Nova Scotia,Provinces,2015,Jun,0.67
+NS,Nova Scotia,Provinces,2015,Sep,0.66
+NS,Nova Scotia,Provinces,2015,Dec,0.68
+NS,Nova Scotia,Provinces,2016,Mar,0.7
+NS,Nova Scotia,Provinces,2016,Jun,0.72
+NS,Nova Scotia,Provinces,2016,Sep,0.76
+NS,Nova Scotia,Provinces,2016,Dec,0.75
+NS,Nova Scotia,Provinces,2017,Mar,0.7
+NS,Nova Scotia,Provinces,2017,Jun,0.64
+NS,Nova Scotia,Provinces,2017,Sep,0.6
+NS,Nova Scotia,Provinces,2017,Dec,0.58
+NS,Nova Scotia,Provinces,2018,Mar,0.59
+NS,Nova Scotia,Provinces,2018,Jun,0.54
+NS,Nova Scotia,Provinces,2018,Sep,0.52
+NS,Nova Scotia,Provinces,2018,Dec,0.56
+NS,Nova Scotia,Provinces,2019,Mar,0.53
+NS,Nova Scotia,Provinces,2019,Jun,0.52
+NS,Nova Scotia,Provinces,2019,Sep,0.5
+NS,Nova Scotia,Provinces,2019,Dec,0.49
+NS,Nova Scotia,Provinces,2020,Mar,0.45
+NS,Nova Scotia,Provinces,2020,Jun,0.46
+NS,Nova Scotia,Provinces,2020,Sep,0.44
+NS,Nova Scotia,Provinces,2020,Dec,0.37
+NS,Nova Scotia,Provinces,2021,Mar,0.35
+NS,Nova Scotia,Provinces,2021,Jun,0.3
+NS,Nova Scotia,Provinces,2021,Sep,0.27
+NS,Nova Scotia,Provinces,2021,Dec,0.26
+NS,Nova Scotia,Provinces,2022,Mar,0.24
+NS,Nova Scotia,Provinces,2022,Jun,0.23
+NS,Nova Scotia,Provinces,2022,Sep,0.23
+NS,Nova Scotia,Provinces,2022,Dec,0.22
+NS,Nova Scotia,Provinces,2023,Mar,0.22
+NS,Nova Scotia,Provinces,2023,Jun,0.2
+NS,Nova Scotia,Provinces,2023,Sep,0.22
+NS,Nova Scotia,Provinces,2023,Dec,0.24
+NS,Nova Scotia,Provinces,2024,Mar,0.24
+NS,Nova Scotia,Provinces,2024,Jun,0.25
+NS,Nova Scotia,Provinces,2024,Sep,0.26
+NS,Nova Scotia,Provinces,2024,Dec,0.28
+NS,Nova Scotia,Provinces,2025,Mar,0.28
+NS,Nova Scotia,Provinces,2025,Jun,0.27
+NS,Nova Scotia,Provinces,2025,Sep,0.25
+NS,Nova Scotia,Provinces,2025,Dec,0.25
+ON,Barrie,City,2012,Sep,0.42
+ON,Barrie,City,2012,Dec,0.39
+ON,Barrie,City,2013,Mar,0.39
+ON,Barrie,City,2013,Jun,0.35
+ON,Barrie,City,2013,Sep,0.34
+ON,Barrie,City,2013,Dec,0.37
+ON,Barrie,City,2014,Mar,0.37
+ON,Barrie,City,2014,Jun,0.31
+ON,Barrie,City,2014,Sep,0.31
+ON,Barrie,City,2014,Dec,0.3
+ON,Barrie,City,2015,Mar,0.33
+ON,Barrie,City,2015,Jun,0.26
+ON,Barrie,City,2015,Sep,0.25
+ON,Barrie,City,2015,Dec,0.22
+ON,Barrie,City,2016,Mar,0.22
+ON,Barrie,City,2016,Jun,0.21
+ON,Barrie,City,2016,Sep,0.19
+ON,Barrie,City,2016,Dec,0.14
+ON,Barrie,City,2017,Mar,0.15
+ON,Barrie,City,2017,Jun,0.12
+ON,Barrie,City,2017,Sep,0.13
+ON,Barrie,City,2017,Dec,0.13
+ON,Barrie,City,2018,Mar,0.11
+ON,Barrie,City,2018,Jun,0.1
+ON,Barrie,City,2018,Sep,0.11
+ON,Barrie,City,2018,Dec,0.14
+ON,Barrie,City,2019,Mar,0.12
+ON,Barrie,City,2019,Jun,0.1
+ON,Barrie,City,2019,Sep,0.11
+ON,Barrie,City,2019,Dec,0.14
+ON,Barrie,City,2020,Mar,0.14
+ON,Barrie,City,2020,Jun,0.13
+ON,Barrie,City,2020,Sep,0.16
+ON,Barrie,City,2020,Dec,0.13
+ON,Barrie,City,2021,Mar,0.12
+ON,Barrie,City,2021,Jun,0.09
+ON,Barrie,City,2021,Sep,0.08
+ON,Barrie,City,2021,Dec,0.08
+ON,Barrie,City,2022,Mar,0.07
+ON,Barrie,City,2022,Jun,0.05
+ON,Barrie,City,2022,Sep,0.05
+ON,Barrie,City,2022,Dec,0.07
+ON,Barrie,City,2023,Mar,0.09
+ON,Barrie,City,2023,Jun,0.08
+ON,Barrie,City,2023,Sep,0.1
+ON,Barrie,City,2023,Dec,0.12
+ON,Barrie,City,2024,Mar,0.15
+ON,Barrie,City,2024,Jun,0.19
+ON,Barrie,City,2024,Sep,0.22
+ON,Barrie,City,2024,Dec,0.23
+ON,Barrie,City,2025,Mar,0.24
+ON,Barrie,City,2025,Jun,0.24
+ON,Barrie,City,2025,Sep,0.27
+ON,Barrie,City,2025,Dec,0.34
+ON,Brantford,City,2012,Sep,0.42
+ON,Brantford,City,2012,Dec,0.49
+ON,Brantford,City,2013,Mar,0.43
+ON,Brantford,City,2013,Jun,0.44
+ON,Brantford,City,2013,Sep,0.42
+ON,Brantford,City,2013,Dec,0.4
+ON,Brantford,City,2014,Mar,0.42
+ON,Brantford,City,2014,Jun,0.36
+ON,Brantford,City,2014,Sep,0.34
+ON,Brantford,City,2014,Dec,0.32
+ON,Brantford,City,2015,Mar,0.33
+ON,Brantford,City,2015,Jun,0.34
+ON,Brantford,City,2015,Sep,0.34
+ON,Brantford,City,2015,Dec,0.27
+ON,Brantford,City,2016,Mar,0.28
+ON,Brantford,City,2016,Jun,0.27
+ON,Brantford,City,2016,Sep,0.24
+ON,Brantford,City,2016,Dec,0.25
+ON,Brantford,City,2017,Mar,0.2
+ON,Brantford,City,2017,Jun,0.18
+ON,Brantford,City,2017,Sep,0.13
+ON,Brantford,City,2017,Dec,0.15
+ON,Brantford,City,2018,Mar,0.17
+ON,Brantford,City,2018,Jun,0.18
+ON,Brantford,City,2018,Sep,0.13
+ON,Brantford,City,2018,Dec,0.1
+ON,Brantford,City,2019,Mar,0.11
+ON,Brantford,City,2019,Jun,0.1
+ON,Brantford,City,2019,Sep,0.14
+ON,Brantford,City,2019,Dec,0.14
+ON,Brantford,City,2020,Mar,0.15
+ON,Brantford,City,2020,Jun,0.17
+ON,Brantford,City,2020,Sep,0.16
+ON,Brantford,City,2020,Dec,0.15
+ON,Brantford,City,2021,Mar,0.15
+ON,Brantford,City,2021,Jun,0.13
+ON,Brantford,City,2021,Sep,0.11
+ON,Brantford,City,2021,Dec,0.12
+ON,Brantford,City,2022,Mar,0.13
+ON,Brantford,City,2022,Jun,0.13
+ON,Brantford,City,2022,Sep,0.11
+ON,Brantford,City,2022,Dec,0.15
+ON,Brantford,City,2023,Mar,0.11
+ON,Brantford,City,2023,Jun,0.11
+ON,Brantford,City,2023,Sep,0.13
+ON,Brantford,City,2023,Dec,0.17
+ON,Brantford,City,2024,Mar,0.18
+ON,Brantford,City,2024,Jun,0.2
+ON,Brantford,City,2024,Sep,0.2
+ON,Brantford,City,2024,Dec,0.2
+ON,Brantford,City,2025,Mar,0.19
+ON,Brantford,City,2025,Jun,0.26
+ON,Brantford,City,2025,Sep,0.25
+ON,Brantford,City,2025,Dec,0.27
+ON,Greater Sudbury,City,2012,Sep,0.34
+ON,Greater Sudbury,City,2012,Dec,0.35
+ON,Greater Sudbury,City,2013,Mar,0.38
+ON,Greater Sudbury,City,2013,Jun,0.32
+ON,Greater Sudbury,City,2013,Sep,0.32
+ON,Greater Sudbury,City,2013,Dec,0.3
+ON,Greater Sudbury,City,2014,Mar,0.3
+ON,Greater Sudbury,City,2014,Jun,0.3
+ON,Greater Sudbury,City,2014,Sep,0.37
+ON,Greater Sudbury,City,2014,Dec,0.45
+ON,Greater Sudbury,City,2015,Mar,0.5
+ON,Greater Sudbury,City,2015,Jun,0.49
+ON,Greater Sudbury,City,2015,Sep,0.46
+ON,Greater Sudbury,City,2015,Dec,0.5
+ON,Greater Sudbury,City,2016,Mar,0.54
+ON,Greater Sudbury,City,2016,Jun,0.54
+ON,Greater Sudbury,City,2016,Sep,0.48
+ON,Greater Sudbury,City,2016,Dec,0.47
+ON,Greater Sudbury,City,2017,Mar,0.44
+ON,Greater Sudbury,City,2017,Jun,0.47
+ON,Greater Sudbury,City,2017,Sep,0.43
+ON,Greater Sudbury,City,2017,Dec,0.39
+ON,Greater Sudbury,City,2018,Mar,0.34
+ON,Greater Sudbury,City,2018,Jun,0.28
+ON,Greater Sudbury,City,2018,Sep,0.35
+ON,Greater Sudbury,City,2018,Dec,0.35
+ON,Greater Sudbury,City,2019,Mar,0.35
+ON,Greater Sudbury,City,2019,Jun,0.33
+ON,Greater Sudbury,City,2019,Sep,0.34
+ON,Greater Sudbury,City,2019,Dec,0.35
+ON,Greater Sudbury,City,2020,Mar,0.34
+ON,Greater Sudbury,City,2020,Jun,0.29
+ON,Greater Sudbury,City,2020,Sep,0.26
+ON,Greater Sudbury,City,2020,Dec,0.27
+ON,Greater Sudbury,City,2021,Mar,0.28
+ON,Greater Sudbury,City,2021,Jun,0.19
+ON,Greater Sudbury,City,2021,Sep,0.17
+ON,Greater Sudbury,City,2021,Dec,0.15
+ON,Greater Sudbury,City,2022,Mar,0.14
+ON,Greater Sudbury,City,2022,Jun,0.14
+ON,Greater Sudbury,City,2022,Sep,0.18
+ON,Greater Sudbury,City,2022,Dec,0.19
+ON,Greater Sudbury,City,2023,Mar,0.21
+ON,Greater Sudbury,City,2023,Jun,0.19
+ON,Greater Sudbury,City,2023,Sep,0.16
+ON,Greater Sudbury,City,2023,Dec,0.14
+ON,Greater Sudbury,City,2024,Mar,0.17
+ON,Greater Sudbury,City,2024,Jun,0.17
+ON,Greater Sudbury,City,2024,Sep,0.18
+ON,Greater Sudbury,City,2024,Dec,0.17
+ON,Greater Sudbury,City,2025,Mar,0.21
+ON,Greater Sudbury,City,2025,Jun,0.21
+ON,Greater Sudbury,City,2025,Sep,0.17
+ON,Greater Sudbury,City,2025,Dec,0.18
+ON,Guelph,City,2012,Sep,0.21
+ON,Guelph,City,2012,Dec,0.15
+ON,Guelph,City,2013,Mar,0.23
+ON,Guelph,City,2013,Jun,0.19
+ON,Guelph,City,2013,Sep,0.2
+ON,Guelph,City,2013,Dec,0.15
+ON,Guelph,City,2014,Mar,0.18
+ON,Guelph,City,2014,Jun,0.18
+ON,Guelph,City,2014,Sep,0.17
+ON,Guelph,City,2014,Dec,0.15
+ON,Guelph,City,2015,Mar,0.09
+ON,Guelph,City,2015,Jun,0.15
+ON,Guelph,City,2015,Sep,0.11
+ON,Guelph,City,2015,Dec,0.1
+ON,Guelph,City,2016,Mar,0.14
+ON,Guelph,City,2016,Jun,0.14
+ON,Guelph,City,2016,Sep,0.1
+ON,Guelph,City,2016,Dec,0.1
+ON,Guelph,City,2017,Mar,0.1
+ON,Guelph,City,2017,Jun,0.1
+ON,Guelph,City,2017,Sep,0.09
+ON,Guelph,City,2017,Dec,0.08
+ON,Guelph,City,2018,Mar,0.08
+ON,Guelph,City,2018,Jun,0.08
+ON,Guelph,City,2018,Sep,0.09
+ON,Guelph,City,2018,Dec,0.05
+ON,Guelph,City,2019,Mar,0.05
+ON,Guelph,City,2019,Jun,0.05
+ON,Guelph,City,2019,Sep,0.05
+ON,Guelph,City,2019,Dec,0.07
+ON,Guelph,City,2020,Mar,0.05
+ON,Guelph,City,2020,Jun,0.07
+ON,Guelph,City,2020,Sep,0.07
+ON,Guelph,City,2020,Dec,0.06
+ON,Guelph,City,2021,Mar,0.05
+ON,Guelph,City,2021,Jun,0.04
+ON,Guelph,City,2021,Sep,0.03
+ON,Guelph,City,2021,Dec,0.04
+ON,Guelph,City,2022,Mar,0.05
+ON,Guelph,City,2022,Jun,0.06
+ON,Guelph,City,2022,Sep,0.05
+ON,Guelph,City,2022,Dec,0.07
+ON,Guelph,City,2023,Mar,0.08
+ON,Guelph,City,2023,Jun,0.07
+ON,Guelph,City,2023,Sep,0.08
+ON,Guelph,City,2023,Dec,0.09
+ON,Guelph,City,2024,Mar,0.09
+ON,Guelph,City,2024,Jun,0.08
+ON,Guelph,City,2024,Sep,0.1
+ON,Guelph,City,2024,Dec,0.15
+ON,Guelph,City,2025,Mar,0.15
+ON,Guelph,City,2025,Jun,0.13
+ON,Guelph,City,2025,Sep,0.12
+ON,Guelph,City,2025,Dec,0.18
+ON,Hamilton,City,2012,Sep,0.29
+ON,Hamilton,City,2012,Dec,0.31
+ON,Hamilton,City,2013,Mar,0.3
+ON,Hamilton,City,2013,Jun,0.25
+ON,Hamilton,City,2013,Sep,0.26
+ON,Hamilton,City,2013,Dec,0.27
+ON,Hamilton,City,2014,Mar,0.29
+ON,Hamilton,City,2014,Jun,0.26
+ON,Hamilton,City,2014,Sep,0.25
+ON,Hamilton,City,2014,Dec,0.25
+ON,Hamilton,City,2015,Mar,0.25
+ON,Hamilton,City,2015,Jun,0.2
+ON,Hamilton,City,2015,Sep,0.18
+ON,Hamilton,City,2015,Dec,0.16
+ON,Hamilton,City,2016,Mar,0.18
+ON,Hamilton,City,2016,Jun,0.16
+ON,Hamilton,City,2016,Sep,0.15
+ON,Hamilton,City,2016,Dec,0.13
+ON,Hamilton,City,2017,Mar,0.13
+ON,Hamilton,City,2017,Jun,0.1
+ON,Hamilton,City,2017,Sep,0.1
+ON,Hamilton,City,2017,Dec,0.1
+ON,Hamilton,City,2018,Mar,0.09
+ON,Hamilton,City,2018,Jun,0.09
+ON,Hamilton,City,2018,Sep,0.09
+ON,Hamilton,City,2018,Dec,0.09
+ON,Hamilton,City,2019,Mar,0.09
+ON,Hamilton,City,2019,Jun,0.09
+ON,Hamilton,City,2019,Sep,0.08
+ON,Hamilton,City,2019,Dec,0.1
+ON,Hamilton,City,2020,Mar,0.1
+ON,Hamilton,City,2020,Jun,0.1
+ON,Hamilton,City,2020,Sep,0.11
+ON,Hamilton,City,2020,Dec,0.09
+ON,Hamilton,City,2021,Mar,0.1
+ON,Hamilton,City,2021,Jun,0.09
+ON,Hamilton,City,2021,Sep,0.07
+ON,Hamilton,City,2021,Dec,0.06
+ON,Hamilton,City,2022,Mar,0.05
+ON,Hamilton,City,2022,Jun,0.04
+ON,Hamilton,City,2022,Sep,0.05
+ON,Hamilton,City,2022,Dec,0.06
+ON,Hamilton,City,2023,Mar,0.06
+ON,Hamilton,City,2023,Jun,0.06
+ON,Hamilton,City,2023,Sep,0.08
+ON,Hamilton,City,2023,Dec,0.11
+ON,Hamilton,City,2024,Mar,0.11
+ON,Hamilton,City,2024,Jun,0.13
+ON,Hamilton,City,2024,Sep,0.15
+ON,Hamilton,City,2024,Dec,0.17
+ON,Hamilton,City,2025,Mar,0.18
+ON,Hamilton,City,2025,Jun,0.19
+ON,Hamilton,City,2025,Sep,0.21
+ON,Hamilton,City,2025,Dec,0.22
+ON,Kingston,City,2012,Sep,0.31
+ON,Kingston,City,2012,Dec,0.28
+ON,Kingston,City,2013,Mar,0.32
+ON,Kingston,City,2013,Jun,0.33
+ON,Kingston,City,2013,Sep,0.29
+ON,Kingston,City,2013,Dec,0.28
+ON,Kingston,City,2014,Mar,0.26
+ON,Kingston,City,2014,Jun,0.29
+ON,Kingston,City,2014,Sep,0.36
+ON,Kingston,City,2014,Dec,0.36
+ON,Kingston,City,2015,Mar,0.37
+ON,Kingston,City,2015,Jun,0.35
+ON,Kingston,City,2015,Sep,0.34
+ON,Kingston,City,2015,Dec,0.31
+ON,Kingston,City,2016,Mar,0.32
+ON,Kingston,City,2016,Jun,0.3
+ON,Kingston,City,2016,Sep,0.28
+ON,Kingston,City,2016,Dec,0.28
+ON,Kingston,City,2017,Mar,0.28
+ON,Kingston,City,2017,Jun,0.27
+ON,Kingston,City,2017,Sep,0.19
+ON,Kingston,City,2017,Dec,0.19
+ON,Kingston,City,2018,Mar,0.2
+ON,Kingston,City,2018,Jun,0.18
+ON,Kingston,City,2018,Sep,0.15
+ON,Kingston,City,2018,Dec,0.19
+ON,Kingston,City,2019,Mar,0.18
+ON,Kingston,City,2019,Jun,0.21
+ON,Kingston,City,2019,Sep,0.18
+ON,Kingston,City,2019,Dec,0.17
+ON,Kingston,City,2020,Mar,0.19
+ON,Kingston,City,2020,Jun,0.17
+ON,Kingston,City,2020,Sep,0.17
+ON,Kingston,City,2020,Dec,0.18
+ON,Kingston,City,2021,Mar,0.16
+ON,Kingston,City,2021,Jun,0.11
+ON,Kingston,City,2021,Sep,0.06
+ON,Kingston,City,2021,Dec,0.06
+ON,Kingston,City,2022,Mar,0.07
+ON,Kingston,City,2022,Jun,0.08
+ON,Kingston,City,2022,Sep,0.07
+ON,Kingston,City,2022,Dec,0.08
+ON,Kingston,City,2023,Mar,0.09
+ON,Kingston,City,2023,Jun,0.09
+ON,Kingston,City,2023,Sep,0.09
+ON,Kingston,City,2023,Dec,0.11
+ON,Kingston,City,2024,Mar,0.14
+ON,Kingston,City,2024,Jun,0.17
+ON,Kingston,City,2024,Sep,0.14
+ON,Kingston,City,2024,Dec,0.14
+ON,Kingston,City,2025,Mar,0.16
+ON,Kingston,City,2025,Jun,0.14
+ON,Kingston,City,2025,Sep,0.16
+ON,Kingston,City,2025,Dec,0.18
+ON,Kitchener-Cambridge-Waterloo,City,2012,Sep,0.28
+ON,Kitchener-Cambridge-Waterloo,City,2012,Dec,0.28
+ON,Kitchener-Cambridge-Waterloo,City,2013,Mar,0.26
+ON,Kitchener-Cambridge-Waterloo,City,2013,Jun,0.27
+ON,Kitchener-Cambridge-Waterloo,City,2013,Sep,0.27
+ON,Kitchener-Cambridge-Waterloo,City,2013,Dec,0.27
+ON,Kitchener-Cambridge-Waterloo,City,2014,Mar,0.29
+ON,Kitchener-Cambridge-Waterloo,City,2014,Jun,0.25
+ON,Kitchener-Cambridge-Waterloo,City,2014,Sep,0.24
+ON,Kitchener-Cambridge-Waterloo,City,2014,Dec,0.25
+ON,Kitchener-Cambridge-Waterloo,City,2015,Mar,0.25
+ON,Kitchener-Cambridge-Waterloo,City,2015,Jun,0.25
+ON,Kitchener-Cambridge-Waterloo,City,2015,Sep,0.19
+ON,Kitchener-Cambridge-Waterloo,City,2015,Dec,0.19
+ON,Kitchener-Cambridge-Waterloo,City,2016,Mar,0.2
+ON,Kitchener-Cambridge-Waterloo,City,2016,Jun,0.17
+ON,Kitchener-Cambridge-Waterloo,City,2016,Sep,0.13
+ON,Kitchener-Cambridge-Waterloo,City,2016,Dec,0.13
+ON,Kitchener-Cambridge-Waterloo,City,2017,Mar,0.13
+ON,Kitchener-Cambridge-Waterloo,City,2017,Jun,0.1
+ON,Kitchener-Cambridge-Waterloo,City,2017,Sep,0.1
+ON,Kitchener-Cambridge-Waterloo,City,2017,Dec,0.1
+ON,Kitchener-Cambridge-Waterloo,City,2018,Mar,0.1
+ON,Kitchener-Cambridge-Waterloo,City,2018,Jun,0.1
+ON,Kitchener-Cambridge-Waterloo,City,2018,Sep,0.08
+ON,Kitchener-Cambridge-Waterloo,City,2018,Dec,0.1
+ON,Kitchener-Cambridge-Waterloo,City,2019,Mar,0.09
+ON,Kitchener-Cambridge-Waterloo,City,2019,Jun,0.1
+ON,Kitchener-Cambridge-Waterloo,City,2019,Sep,0.11
+ON,Kitchener-Cambridge-Waterloo,City,2019,Dec,0.1
+ON,Kitchener-Cambridge-Waterloo,City,2020,Mar,0.11
+ON,Kitchener-Cambridge-Waterloo,City,2020,Jun,0.09
+ON,Kitchener-Cambridge-Waterloo,City,2020,Sep,0.08
+ON,Kitchener-Cambridge-Waterloo,City,2020,Dec,0.06
+ON,Kitchener-Cambridge-Waterloo,City,2021,Mar,0.07
+ON,Kitchener-Cambridge-Waterloo,City,2021,Jun,0.05
+ON,Kitchener-Cambridge-Waterloo,City,2021,Sep,0.06
+ON,Kitchener-Cambridge-Waterloo,City,2021,Dec,0.05
+ON,Kitchener-Cambridge-Waterloo,City,2022,Mar,0.04
+ON,Kitchener-Cambridge-Waterloo,City,2022,Jun,0.05
+ON,Kitchener-Cambridge-Waterloo,City,2022,Sep,0.06
+ON,Kitchener-Cambridge-Waterloo,City,2022,Dec,0.07
+ON,Kitchener-Cambridge-Waterloo,City,2023,Mar,0.07
+ON,Kitchener-Cambridge-Waterloo,City,2023,Jun,0.06
+ON,Kitchener-Cambridge-Waterloo,City,2023,Sep,0.06
+ON,Kitchener-Cambridge-Waterloo,City,2023,Dec,0.09
+ON,Kitchener-Cambridge-Waterloo,City,2024,Mar,0.13
+ON,Kitchener-Cambridge-Waterloo,City,2024,Jun,0.14
+ON,Kitchener-Cambridge-Waterloo,City,2024,Sep,0.16
+ON,Kitchener-Cambridge-Waterloo,City,2024,Dec,0.17
+ON,Kitchener-Cambridge-Waterloo,City,2025,Mar,0.18
+ON,Kitchener-Cambridge-Waterloo,City,2025,Jun,0.18
+ON,Kitchener-Cambridge-Waterloo,City,2025,Sep,0.16
+ON,Kitchener-Cambridge-Waterloo,City,2025,Dec,0.21
+ON,London,City,2012,Sep,0.39
+ON,London,City,2012,Dec,0.4
+ON,London,City,2013,Mar,0.39
+ON,London,City,2013,Jun,0.33
+ON,London,City,2013,Sep,0.32
+ON,London,City,2013,Dec,0.35
+ON,London,City,2014,Mar,0.32
+ON,London,City,2014,Jun,0.33
+ON,London,City,2014,Sep,0.33
+ON,London,City,2014,Dec,0.32
+ON,London,City,2015,Mar,0.3
+ON,London,City,2015,Jun,0.28
+ON,London,City,2015,Sep,0.28
+ON,London,City,2015,Dec,0.31
+ON,London,City,2016,Mar,0.3
+ON,London,City,2016,Jun,0.26
+ON,London,City,2016,Sep,0.25
+ON,London,City,2016,Dec,0.24
+ON,London,City,2017,Mar,0.21
+ON,London,City,2017,Jun,0.21
+ON,London,City,2017,Sep,0.19
+ON,London,City,2017,Dec,0.15
+ON,London,City,2018,Mar,0.17
+ON,London,City,2018,Jun,0.14
+ON,London,City,2018,Sep,0.14
+ON,London,City,2018,Dec,0.14
+ON,London,City,2019,Mar,0.13
+ON,London,City,2019,Jun,0.11
+ON,London,City,2019,Sep,0.1
+ON,London,City,2019,Dec,0.1
+ON,London,City,2020,Mar,0.12
+ON,London,City,2020,Jun,0.13
+ON,London,City,2020,Sep,0.13
+ON,London,City,2020,Dec,0.13
+ON,London,City,2021,Mar,0.12
+ON,London,City,2021,Jun,0.1
+ON,London,City,2021,Sep,0.09
+ON,London,City,2021,Dec,0.07
+ON,London,City,2022,Mar,0.07
+ON,London,City,2022,Jun,0.05
+ON,London,City,2022,Sep,0.06
+ON,London,City,2022,Dec,0.07
+ON,London,City,2023,Mar,0.09
+ON,London,City,2023,Jun,0.1
+ON,London,City,2023,Sep,0.11
+ON,London,City,2023,Dec,0.11
+ON,London,City,2024,Mar,0.14
+ON,London,City,2024,Jun,0.16
+ON,London,City,2024,Sep,0.19
+ON,London,City,2024,Dec,0.19
+ON,London,City,2025,Mar,0.21
+ON,London,City,2025,Jun,0.18
+ON,London,City,2025,Sep,0.19
+ON,London,City,2025,Dec,0.23
+ON,Ontario,Provinces,2012,Sep,0.31
+ON,Ontario,Provinces,2012,Dec,0.31
+ON,Ontario,Provinces,2013,Mar,0.31
+ON,Ontario,Provinces,2013,Jun,0.29
+ON,Ontario,Provinces,2013,Sep,0.28
+ON,Ontario,Provinces,2013,Dec,0.28
+ON,Ontario,Provinces,2014,Mar,0.29
+ON,Ontario,Provinces,2014,Jun,0.27
+ON,Ontario,Provinces,2014,Sep,0.27
+ON,Ontario,Provinces,2014,Dec,0.26
+ON,Ontario,Provinces,2015,Mar,0.27
+ON,Ontario,Provinces,2015,Jun,0.25
+ON,Ontario,Provinces,2015,Sep,0.24
+ON,Ontario,Provinces,2015,Dec,0.23
+ON,Ontario,Provinces,2016,Mar,0.24
+ON,Ontario,Provinces,2016,Jun,0.22
+ON,Ontario,Provinces,2016,Sep,0.2
+ON,Ontario,Provinces,2016,Dec,0.19
+ON,Ontario,Provinces,2017,Mar,0.18
+ON,Ontario,Provinces,2017,Jun,0.16
+ON,Ontario,Provinces,2017,Sep,0.16
+ON,Ontario,Provinces,2017,Dec,0.15
+ON,Ontario,Provinces,2018,Mar,0.15
+ON,Ontario,Provinces,2018,Jun,0.14
+ON,Ontario,Provinces,2018,Sep,0.13
+ON,Ontario,Provinces,2018,Dec,0.14
+ON,Ontario,Provinces,2019,Mar,0.13
+ON,Ontario,Provinces,2019,Jun,0.13
+ON,Ontario,Provinces,2019,Sep,0.13
+ON,Ontario,Provinces,2019,Dec,0.14
+ON,Ontario,Provinces,2020,Mar,0.13
+ON,Ontario,Provinces,2020,Jun,0.14
+ON,Ontario,Provinces,2020,Sep,0.14
+ON,Ontario,Provinces,2020,Dec,0.12
+ON,Ontario,Provinces,2021,Mar,0.12
+ON,Ontario,Provinces,2021,Jun,0.1
+ON,Ontario,Provinces,2021,Sep,0.09
+ON,Ontario,Provinces,2021,Dec,0.08
+ON,Ontario,Provinces,2022,Mar,0.08
+ON,Ontario,Provinces,2022,Jun,0.07
+ON,Ontario,Provinces,2022,Sep,0.07
+ON,Ontario,Provinces,2022,Dec,0.08
+ON,Ontario,Provinces,2023,Mar,0.09
+ON,Ontario,Provinces,2023,Jun,0.09
+ON,Ontario,Provinces,2023,Sep,0.1
+ON,Ontario,Provinces,2023,Dec,0.13
+ON,Ontario,Provinces,2024,Mar,0.15
+ON,Ontario,Provinces,2024,Jun,0.16
+ON,Ontario,Provinces,2024,Sep,0.18
+ON,Ontario,Provinces,2024,Dec,0.2
+ON,Ontario,Provinces,2025,Mar,0.22
+ON,Ontario,Provinces,2025,Jun,0.23
+ON,Ontario,Provinces,2025,Sep,0.24
+ON,Ontario,Provinces,2025,Dec,0.27
+ON,Oshawa,City,2012,Sep,0.37
+ON,Oshawa,City,2012,Dec,0.32
+ON,Oshawa,City,2013,Mar,0.27
+ON,Oshawa,City,2013,Jun,0.26
+ON,Oshawa,City,2013,Sep,0.26
+ON,Oshawa,City,2013,Dec,0.27
+ON,Oshawa,City,2014,Mar,0.25
+ON,Oshawa,City,2014,Jun,0.24
+ON,Oshawa,City,2014,Sep,0.24
+ON,Oshawa,City,2014,Dec,0.21
+ON,Oshawa,City,2015,Mar,0.23
+ON,Oshawa,City,2015,Jun,0.18
+ON,Oshawa,City,2015,Sep,0.21
+ON,Oshawa,City,2015,Dec,0.18
+ON,Oshawa,City,2016,Mar,0.17
+ON,Oshawa,City,2016,Jun,0.14
+ON,Oshawa,City,2016,Sep,0.13
+ON,Oshawa,City,2016,Dec,0.14
+ON,Oshawa,City,2017,Mar,0.14
+ON,Oshawa,City,2017,Jun,0.13
+ON,Oshawa,City,2017,Sep,0.14
+ON,Oshawa,City,2017,Dec,0.15
+ON,Oshawa,City,2018,Mar,0.12
+ON,Oshawa,City,2018,Jun,0.1
+ON,Oshawa,City,2018,Sep,0.09
+ON,Oshawa,City,2018,Dec,0.13
+ON,Oshawa,City,2019,Mar,0.12
+ON,Oshawa,City,2019,Jun,0.12
+ON,Oshawa,City,2019,Sep,0.14
+ON,Oshawa,City,2019,Dec,0.13
+ON,Oshawa,City,2020,Mar,0.13
+ON,Oshawa,City,2020,Jun,0.14
+ON,Oshawa,City,2020,Sep,0.13
+ON,Oshawa,City,2020,Dec,0.12
+ON,Oshawa,City,2021,Mar,0.1
+ON,Oshawa,City,2021,Jun,0.07
+ON,Oshawa,City,2021,Sep,0.06
+ON,Oshawa,City,2021,Dec,0.06
+ON,Oshawa,City,2022,Mar,0.06
+ON,Oshawa,City,2022,Jun,0.06
+ON,Oshawa,City,2022,Sep,0.06
+ON,Oshawa,City,2022,Dec,0.08
+ON,Oshawa,City,2023,Mar,0.08
+ON,Oshawa,City,2023,Jun,0.08
+ON,Oshawa,City,2023,Sep,0.08
+ON,Oshawa,City,2023,Dec,0.13
+ON,Oshawa,City,2024,Mar,0.16
+ON,Oshawa,City,2024,Jun,0.17
+ON,Oshawa,City,2024,Sep,0.2
+ON,Oshawa,City,2024,Dec,0.24
+ON,Oshawa,City,2025,Mar,0.26
+ON,Oshawa,City,2025,Jun,0.24
+ON,Oshawa,City,2025,Sep,0.25
+ON,Oshawa,City,2025,Dec,0.29
+ON,Ottawa-Gatineau,City,2012,Sep,0.21
+ON,Ottawa-Gatineau,City,2012,Dec,0.22
+ON,Ottawa-Gatineau,City,2013,Mar,0.22
+ON,Ottawa-Gatineau,City,2013,Jun,0.24
+ON,Ottawa-Gatineau,City,2013,Sep,0.24
+ON,Ottawa-Gatineau,City,2013,Dec,0.25
+ON,Ottawa-Gatineau,City,2014,Mar,0.27
+ON,Ottawa-Gatineau,City,2014,Jun,0.27
+ON,Ottawa-Gatineau,City,2014,Sep,0.27
+ON,Ottawa-Gatineau,City,2014,Dec,0.29
+ON,Ottawa-Gatineau,City,2015,Mar,0.32
+ON,Ottawa-Gatineau,City,2015,Jun,0.3
+ON,Ottawa-Gatineau,City,2015,Sep,0.3
+ON,Ottawa-Gatineau,City,2015,Dec,0.31
+ON,Ottawa-Gatineau,City,2016,Mar,0.32
+ON,Ottawa-Gatineau,City,2016,Jun,0.31
+ON,Ottawa-Gatineau,City,2016,Sep,0.3
+ON,Ottawa-Gatineau,City,2016,Dec,0.3
+ON,Ottawa-Gatineau,City,2017,Mar,0.3
+ON,Ottawa-Gatineau,City,2017,Jun,0.29
+ON,Ottawa-Gatineau,City,2017,Sep,0.28
+ON,Ottawa-Gatineau,City,2017,Dec,0.27
+ON,Ottawa-Gatineau,City,2018,Mar,0.26
+ON,Ottawa-Gatineau,City,2018,Jun,0.25
+ON,Ottawa-Gatineau,City,2018,Sep,0.24
+ON,Ottawa-Gatineau,City,2018,Dec,0.26
+ON,Ottawa-Gatineau,City,2019,Mar,0.24
+ON,Ottawa-Gatineau,City,2019,Jun,0.23
+ON,Ottawa-Gatineau,City,2019,Sep,0.22
+ON,Ottawa-Gatineau,City,2019,Dec,0.21
+ON,Ottawa-Gatineau,City,2020,Mar,0.2
+ON,Ottawa-Gatineau,City,2020,Jun,0.19
+ON,Ottawa-Gatineau,City,2020,Sep,0.19
+ON,Ottawa-Gatineau,City,2020,Dec,0.16
+ON,Ottawa-Gatineau,City,2021,Mar,0.15
+ON,Ottawa-Gatineau,City,2021,Jun,0.13
+ON,Ottawa-Gatineau,City,2021,Sep,0.1
+ON,Ottawa-Gatineau,City,2021,Dec,0.1
+ON,Ottawa-Gatineau,City,2022,Mar,0.09
+ON,Ottawa-Gatineau,City,2022,Jun,0.08
+ON,Ottawa-Gatineau,City,2022,Sep,0.07
+ON,Ottawa-Gatineau,City,2022,Dec,0.08
+ON,Ottawa-Gatineau,City,2023,Mar,0.09
+ON,Ottawa-Gatineau,City,2023,Jun,0.09
+ON,Ottawa-Gatineau,City,2023,Sep,0.09
+ON,Ottawa-Gatineau,City,2023,Dec,0.11
+ON,Ottawa-Gatineau,City,2024,Mar,0.11
+ON,Ottawa-Gatineau,City,2024,Jun,0.12
+ON,Ottawa-Gatineau,City,2024,Sep,0.14
+ON,Ottawa-Gatineau,City,2024,Dec,0.15
+ON,Ottawa-Gatineau,City,2025,Mar,0.16
+ON,Ottawa-Gatineau,City,2025,Jun,0.16
+ON,Ottawa-Gatineau,City,2025,Sep,0.15
+ON,Ottawa-Gatineau,City,2025,Dec,0.16
+ON,Peterborough,City,2012,Sep,0.41
+ON,Peterborough,City,2012,Dec,0.38
+ON,Peterborough,City,2013,Mar,0.37
+ON,Peterborough,City,2013,Jun,0.31
+ON,Peterborough,City,2013,Sep,0.26
+ON,Peterborough,City,2013,Dec,0.27
+ON,Peterborough,City,2014,Mar,0.31
+ON,Peterborough,City,2014,Jun,0.32
+ON,Peterborough,City,2014,Sep,0.3
+ON,Peterborough,City,2014,Dec,0.28
+ON,Peterborough,City,2015,Mar,0.3
+ON,Peterborough,City,2015,Jun,0.24
+ON,Peterborough,City,2015,Sep,0.24
+ON,Peterborough,City,2015,Dec,0.21
+ON,Peterborough,City,2016,Mar,0.21
+ON,Peterborough,City,2016,Jun,0.24
+ON,Peterborough,City,2016,Sep,0.23
+ON,Peterborough,City,2016,Dec,0.2
+ON,Peterborough,City,2017,Mar,0.2
+ON,Peterborough,City,2017,Jun,0.14
+ON,Peterborough,City,2017,Sep,0.14
+ON,Peterborough,City,2017,Dec,0.15
+ON,Peterborough,City,2018,Mar,0.18
+ON,Peterborough,City,2018,Jun,0.15
+ON,Peterborough,City,2018,Sep,0.12
+ON,Peterborough,City,2018,Dec,0.09
+ON,Peterborough,City,2019,Mar,0.11
+ON,Peterborough,City,2019,Jun,0.12
+ON,Peterborough,City,2019,Sep,0.1
+ON,Peterborough,City,2019,Dec,0.14
+ON,Peterborough,City,2020,Mar,0.09
+ON,Peterborough,City,2020,Jun,0.13
+ON,Peterborough,City,2020,Sep,0.14
+ON,Peterborough,City,2020,Dec,0.12
+ON,Peterborough,City,2021,Mar,0.13
+ON,Peterborough,City,2021,Jun,0.13
+ON,Peterborough,City,2021,Sep,0.09
+ON,Peterborough,City,2021,Dec,0.1
+ON,Peterborough,City,2022,Mar,0.07
+ON,Peterborough,City,2022,Jun,0.06
+ON,Peterborough,City,2022,Sep,0.1
+ON,Peterborough,City,2022,Dec,0.09
+ON,Peterborough,City,2023,Mar,0.1
+ON,Peterborough,City,2023,Jun,0.09
+ON,Peterborough,City,2023,Sep,0.09
+ON,Peterborough,City,2023,Dec,0.13
+ON,Peterborough,City,2024,Mar,0.15
+ON,Peterborough,City,2024,Jun,0.15
+ON,Peterborough,City,2024,Sep,0.19
+ON,Peterborough,City,2024,Dec,0.19
+ON,Peterborough,City,2025,Mar,0.21
+ON,Peterborough,City,2025,Jun,0.19
+ON,Peterborough,City,2025,Sep,0.2
+ON,Peterborough,City,2025,Dec,0.25
+ON,St. Catharines-Niagara,City,2012,Sep,0.54
+ON,St. Catharines-Niagara,City,2012,Dec,0.54
+ON,St. Catharines-Niagara,City,2013,Mar,0.55
+ON,St. Catharines-Niagara,City,2013,Jun,0.51
+ON,St. Catharines-Niagara,City,2013,Sep,0.53
+ON,St. Catharines-Niagara,City,2013,Dec,0.52
+ON,St. Catharines-Niagara,City,2014,Mar,0.51
+ON,St. Catharines-Niagara,City,2014,Jun,0.47
+ON,St. Catharines-Niagara,City,2014,Sep,0.43
+ON,St. Catharines-Niagara,City,2014,Dec,0.39
+ON,St. Catharines-Niagara,City,2015,Mar,0.42
+ON,St. Catharines-Niagara,City,2015,Jun,0.41
+ON,St. Catharines-Niagara,City,2015,Sep,0.41
+ON,St. Catharines-Niagara,City,2015,Dec,0.34
+ON,St. Catharines-Niagara,City,2016,Mar,0.35
+ON,St. Catharines-Niagara,City,2016,Jun,0.34
+ON,St. Catharines-Niagara,City,2016,Sep,0.29
+ON,St. Catharines-Niagara,City,2016,Dec,0.23
+ON,St. Catharines-Niagara,City,2017,Mar,0.21
+ON,St. Catharines-Niagara,City,2017,Jun,0.18
+ON,St. Catharines-Niagara,City,2017,Sep,0.15
+ON,St. Catharines-Niagara,City,2017,Dec,0.12
+ON,St. Catharines-Niagara,City,2018,Mar,0.13
+ON,St. Catharines-Niagara,City,2018,Jun,0.1
+ON,St. Catharines-Niagara,City,2018,Sep,0.1
+ON,St. Catharines-Niagara,City,2018,Dec,0.09
+ON,St. Catharines-Niagara,City,2019,Mar,0.11
+ON,St. Catharines-Niagara,City,2019,Jun,0.1
+ON,St. Catharines-Niagara,City,2019,Sep,0.1
+ON,St. Catharines-Niagara,City,2019,Dec,0.12
+ON,St. Catharines-Niagara,City,2020,Mar,0.11
+ON,St. Catharines-Niagara,City,2020,Jun,0.13
+ON,St. Catharines-Niagara,City,2020,Sep,0.12
+ON,St. Catharines-Niagara,City,2020,Dec,0.11
+ON,St. Catharines-Niagara,City,2021,Mar,0.11
+ON,St. Catharines-Niagara,City,2021,Jun,0.1
+ON,St. Catharines-Niagara,City,2021,Sep,0.09
+ON,St. Catharines-Niagara,City,2021,Dec,0.07
+ON,St. Catharines-Niagara,City,2022,Mar,0.07
+ON,St. Catharines-Niagara,City,2022,Jun,0.07
+ON,St. Catharines-Niagara,City,2022,Sep,0.08
+ON,St. Catharines-Niagara,City,2022,Dec,0.09
+ON,St. Catharines-Niagara,City,2023,Mar,0.11
+ON,St. Catharines-Niagara,City,2023,Jun,0.12
+ON,St. Catharines-Niagara,City,2023,Sep,0.13
+ON,St. Catharines-Niagara,City,2023,Dec,0.16
+ON,St. Catharines-Niagara,City,2024,Mar,0.19
+ON,St. Catharines-Niagara,City,2024,Jun,0.2
+ON,St. Catharines-Niagara,City,2024,Sep,0.19
+ON,St. Catharines-Niagara,City,2024,Dec,0.19
+ON,St. Catharines-Niagara,City,2025,Mar,0.23
+ON,St. Catharines-Niagara,City,2025,Jun,0.24
+ON,St. Catharines-Niagara,City,2025,Sep,0.23
+ON,St. Catharines-Niagara,City,2025,Dec,0.26
+ON,Thunder Bay,City,2012,Sep,0.33
+ON,Thunder Bay,City,2012,Dec,0.32
+ON,Thunder Bay,City,2013,Mar,0.33
+ON,Thunder Bay,City,2013,Jun,0.28
+ON,Thunder Bay,City,2013,Sep,0.32
+ON,Thunder Bay,City,2013,Dec,0.29
+ON,Thunder Bay,City,2014,Mar,0.31
+ON,Thunder Bay,City,2014,Jun,0.25
+ON,Thunder Bay,City,2014,Sep,0.19
+ON,Thunder Bay,City,2014,Dec,0.21
+ON,Thunder Bay,City,2015,Mar,0.28
+ON,Thunder Bay,City,2015,Jun,0.26
+ON,Thunder Bay,City,2015,Sep,0.28
+ON,Thunder Bay,City,2015,Dec,0.23
+ON,Thunder Bay,City,2016,Mar,0.25
+ON,Thunder Bay,City,2016,Jun,0.25
+ON,Thunder Bay,City,2016,Sep,0.27
+ON,Thunder Bay,City,2016,Dec,0.21
+ON,Thunder Bay,City,2017,Mar,0.27
+ON,Thunder Bay,City,2017,Jun,0.24
+ON,Thunder Bay,City,2017,Sep,0.24
+ON,Thunder Bay,City,2017,Dec,0.23
+ON,Thunder Bay,City,2018,Mar,0.25
+ON,Thunder Bay,City,2018,Jun,0.24
+ON,Thunder Bay,City,2018,Sep,0.31
+ON,Thunder Bay,City,2018,Dec,0.35
+ON,Thunder Bay,City,2019,Mar,0.36
+ON,Thunder Bay,City,2019,Jun,0.32
+ON,Thunder Bay,City,2019,Sep,0.38
+ON,Thunder Bay,City,2019,Dec,0.3
+ON,Thunder Bay,City,2020,Mar,0.29
+ON,Thunder Bay,City,2020,Jun,0.31
+ON,Thunder Bay,City,2020,Sep,0.32
+ON,Thunder Bay,City,2020,Dec,0.26
+ON,Thunder Bay,City,2021,Mar,0.28
+ON,Thunder Bay,City,2021,Jun,0.21
+ON,Thunder Bay,City,2021,Sep,0.21
+ON,Thunder Bay,City,2021,Dec,0.19
+ON,Thunder Bay,City,2022,Mar,0.21
+ON,Thunder Bay,City,2022,Jun,0.18
+ON,Thunder Bay,City,2022,Sep,0.2
+ON,Thunder Bay,City,2022,Dec,0.26
+ON,Thunder Bay,City,2023,Mar,0.21
+ON,Thunder Bay,City,2023,Jun,0.19
+ON,Thunder Bay,City,2023,Sep,0.16
+ON,Thunder Bay,City,2023,Dec,0.15
+ON,Thunder Bay,City,2024,Mar,0.24
+ON,Thunder Bay,City,2024,Jun,0.2
+ON,Thunder Bay,City,2024,Sep,0.22
+ON,Thunder Bay,City,2024,Dec,0.31
+ON,Thunder Bay,City,2025,Mar,0.26
+ON,Thunder Bay,City,2025,Jun,0.3
+ON,Thunder Bay,City,2025,Sep,0.24
+ON,Thunder Bay,City,2025,Dec,0.25
+ON,Toronto,City,2012,Sep,0.24
+ON,Toronto,City,2012,Dec,0.23
+ON,Toronto,City,2013,Mar,0.23
+ON,Toronto,City,2013,Jun,0.21
+ON,Toronto,City,2013,Sep,0.2
+ON,Toronto,City,2013,Dec,0.2
+ON,Toronto,City,2014,Mar,0.22
+ON,Toronto,City,2014,Jun,0.19
+ON,Toronto,City,2014,Sep,0.19
+ON,Toronto,City,2014,Dec,0.18
+ON,Toronto,City,2015,Mar,0.19
+ON,Toronto,City,2015,Jun,0.16
+ON,Toronto,City,2015,Sep,0.15
+ON,Toronto,City,2015,Dec,0.15
+ON,Toronto,City,2016,Mar,0.15
+ON,Toronto,City,2016,Jun,0.14
+ON,Toronto,City,2016,Sep,0.13
+ON,Toronto,City,2016,Dec,0.12
+ON,Toronto,City,2017,Mar,0.11
+ON,Toronto,City,2017,Jun,0.1
+ON,Toronto,City,2017,Sep,0.09
+ON,Toronto,City,2017,Dec,0.09
+ON,Toronto,City,2018,Mar,0.09
+ON,Toronto,City,2018,Jun,0.1
+ON,Toronto,City,2018,Sep,0.1
+ON,Toronto,City,2018,Dec,0.1
+ON,Toronto,City,2019,Mar,0.1
+ON,Toronto,City,2019,Jun,0.1
+ON,Toronto,City,2019,Sep,0.11
+ON,Toronto,City,2019,Dec,0.11
+ON,Toronto,City,2020,Mar,0.11
+ON,Toronto,City,2020,Jun,0.11
+ON,Toronto,City,2020,Sep,0.12
+ON,Toronto,City,2020,Dec,0.1
+ON,Toronto,City,2021,Mar,0.1
+ON,Toronto,City,2021,Jun,0.09
+ON,Toronto,City,2021,Sep,0.08
+ON,Toronto,City,2021,Dec,0.07
+ON,Toronto,City,2022,Mar,0.07
+ON,Toronto,City,2022,Jun,0.06
+ON,Toronto,City,2022,Sep,0.06
+ON,Toronto,City,2022,Dec,0.07
+ON,Toronto,City,2023,Mar,0.08
+ON,Toronto,City,2023,Jun,0.08
+ON,Toronto,City,2023,Sep,0.1
+ON,Toronto,City,2023,Dec,0.12
+ON,Toronto,City,2024,Mar,0.14
+ON,Toronto,City,2024,Jun,0.15
+ON,Toronto,City,2024,Sep,0.17
+ON,Toronto,City,2024,Dec,0.2
+ON,Toronto,City,2025,Mar,0.23
+ON,Toronto,City,2025,Jun,0.24
+ON,Toronto,City,2025,Sep,0.26
+ON,Toronto,City,2025,Dec,0.29
+ON,Windsor,City,2012,Sep,0.54
+ON,Windsor,City,2012,Dec,0.53
+ON,Windsor,City,2013,Mar,0.51
+ON,Windsor,City,2013,Jun,0.47
+ON,Windsor,City,2013,Sep,0.44
+ON,Windsor,City,2013,Dec,0.4
+ON,Windsor,City,2014,Mar,0.4
+ON,Windsor,City,2014,Jun,0.34
+ON,Windsor,City,2014,Sep,0.38
+ON,Windsor,City,2014,Dec,0.38
+ON,Windsor,City,2015,Mar,0.36
+ON,Windsor,City,2015,Jun,0.35
+ON,Windsor,City,2015,Sep,0.35
+ON,Windsor,City,2015,Dec,0.4
+ON,Windsor,City,2016,Mar,0.33
+ON,Windsor,City,2016,Jun,0.26
+ON,Windsor,City,2016,Sep,0.24
+ON,Windsor,City,2016,Dec,0.24
+ON,Windsor,City,2017,Mar,0.22
+ON,Windsor,City,2017,Jun,0.2
+ON,Windsor,City,2017,Sep,0.21
+ON,Windsor,City,2017,Dec,0.19
+ON,Windsor,City,2018,Mar,0.18
+ON,Windsor,City,2018,Jun,0.18
+ON,Windsor,City,2018,Sep,0.16
+ON,Windsor,City,2018,Dec,0.16
+ON,Windsor,City,2019,Mar,0.15
+ON,Windsor,City,2019,Jun,0.15
+ON,Windsor,City,2019,Sep,0.16
+ON,Windsor,City,2019,Dec,0.15
+ON,Windsor,City,2020,Mar,0.13
+ON,Windsor,City,2020,Jun,0.12
+ON,Windsor,City,2020,Sep,0.16
+ON,Windsor,City,2020,Dec,0.11
+ON,Windsor,City,2021,Mar,0.14
+ON,Windsor,City,2021,Jun,0.09
+ON,Windsor,City,2021,Sep,0.09
+ON,Windsor,City,2021,Dec,0.09
+ON,Windsor,City,2022,Mar,0.08
+ON,Windsor,City,2022,Jun,0.07
+ON,Windsor,City,2022,Sep,0.06
+ON,Windsor,City,2022,Dec,0.09
+ON,Windsor,City,2023,Mar,0.1
+ON,Windsor,City,2023,Jun,0.09
+ON,Windsor,City,2023,Sep,0.1
+ON,Windsor,City,2023,Dec,0.12
+ON,Windsor,City,2024,Mar,0.14
+ON,Windsor,City,2024,Jun,0.15
+ON,Windsor,City,2024,Sep,0.18
+ON,Windsor,City,2024,Dec,0.15
+ON,Windsor,City,2025,Mar,0.16
+ON,Windsor,City,2025,Jun,0.18
+ON,Windsor,City,2025,Sep,0.19
+ON,Windsor,City,2025,Dec,0.22
+PEI,Charlottetown,City,2012,Sep,0.46
+PEI,Charlottetown,City,2012,Dec,0.31
+PEI,Charlottetown,City,2013,Mar,0.35
+PEI,Charlottetown,City,2013,Jun,0.32
+PEI,Charlottetown,City,2013,Sep,0.4
+PEI,Charlottetown,City,2013,Dec,0.48
+PEI,Charlottetown,City,2014,Mar,0.49
+PEI,Charlottetown,City,2014,Jun,0.41
+PEI,Charlottetown,City,2014,Sep,0.34
+PEI,Charlottetown,City,2014,Dec,0.41
+PEI,Charlottetown,City,2015,Mar,0.53
+PEI,Charlottetown,City,2015,Jun,0.57
+PEI,Charlottetown,City,2015,Sep,0.55
+PEI,Charlottetown,City,2015,Dec,0.59
+PEI,Charlottetown,City,2016,Mar,0.56
+PEI,Charlottetown,City,2016,Jun,0.6
+PEI,Charlottetown,City,2016,Sep,0.58
+PEI,Charlottetown,City,2016,Dec,0.55
+PEI,Charlottetown,City,2017,Mar,0.61
+PEI,Charlottetown,City,2017,Jun,0.49
+PEI,Charlottetown,City,2017,Sep,0.41
+PEI,Charlottetown,City,2017,Dec,0.29
+PEI,Charlottetown,City,2018,Mar,0.35
+PEI,Charlottetown,City,2018,Jun,0.33
+PEI,Charlottetown,City,2018,Sep,0.31
+PEI,Charlottetown,City,2018,Dec,0.27
+PEI,Charlottetown,City,2019,Mar,0.26
+PEI,Charlottetown,City,2019,Jun,0.35
+PEI,Charlottetown,City,2019,Sep,0.31
+PEI,Charlottetown,City,2019,Dec,0.27
+PEI,Charlottetown,City,2020,Mar,0.19
+PEI,Charlottetown,City,2020,Jun,0.22
+PEI,Charlottetown,City,2020,Sep,0.27
+PEI,Charlottetown,City,2020,Dec,0.19
+PEI,Charlottetown,City,2021,Mar,0.19
+PEI,Charlottetown,City,2021,Jun,0.14
+PEI,Charlottetown,City,2021,Sep,0.14
+PEI,Charlottetown,City,2021,Dec,0.11
+PEI,Charlottetown,City,2022,Mar,0.12
+PEI,Charlottetown,City,2022,Jun,0.09
+PEI,Charlottetown,City,2022,Sep,0.09
+PEI,Charlottetown,City,2022,Dec,0.09
+PEI,Charlottetown,City,2023,Mar,0.08
+PEI,Charlottetown,City,2023,Jun,0.11
+PEI,Charlottetown,City,2023,Sep,0.09
+PEI,Charlottetown,City,2023,Dec,0.11
+PEI,Charlottetown,City,2024,Mar,0.09
+PEI,Charlottetown,City,2024,Jun,0.11
+PEI,Charlottetown,City,2024,Sep,0.14
+PEI,Charlottetown,City,2024,Dec,0.13
+PEI,Charlottetown,City,2025,Mar,0.13
+PEI,Charlottetown,City,2025,Jun,0.18
+PEI,Charlottetown,City,2025,Sep,0.16
+PEI,Charlottetown,City,2025,Dec,0.19
+PEI,Prince Edward Island,Provinces,2012,Sep,0.57
+PEI,Prince Edward Island,Provinces,2012,Dec,0.5
+PEI,Prince Edward Island,Provinces,2013,Mar,0.55
+PEI,Prince Edward Island,Provinces,2013,Jun,0.47
+PEI,Prince Edward Island,Provinces,2013,Sep,0.56
+PEI,Prince Edward Island,Provinces,2013,Dec,0.58
+PEI,Prince Edward Island,Provinces,2014,Mar,0.6
+PEI,Prince Edward Island,Provinces,2014,Jun,0.6
+PEI,Prince Edward Island,Provinces,2014,Sep,0.56
+PEI,Prince Edward Island,Provinces,2014,Dec,0.57
+PEI,Prince Edward Island,Provinces,2015,Mar,0.68
+PEI,Prince Edward Island,Provinces,2015,Jun,0.62
+PEI,Prince Edward Island,Provinces,2015,Sep,0.63
+PEI,Prince Edward Island,Provinces,2015,Dec,0.67
+PEI,Prince Edward Island,Provinces,2016,Mar,0.7
+PEI,Prince Edward Island,Provinces,2016,Jun,0.7
+PEI,Prince Edward Island,Provinces,2016,Sep,0.67
+PEI,Prince Edward Island,Provinces,2016,Dec,0.6
+PEI,Prince Edward Island,Provinces,2017,Mar,0.66
+PEI,Prince Edward Island,Provinces,2017,Jun,0.55
+PEI,Prince Edward Island,Provinces,2017,Sep,0.54
+PEI,Prince Edward Island,Provinces,2017,Dec,0.44
+PEI,Prince Edward Island,Provinces,2018,Mar,0.5
+PEI,Prince Edward Island,Provinces,2018,Jun,0.45
+PEI,Prince Edward Island,Provinces,2018,Sep,0.43
+PEI,Prince Edward Island,Provinces,2018,Dec,0.39
+PEI,Prince Edward Island,Provinces,2019,Mar,0.38
+PEI,Prince Edward Island,Provinces,2019,Jun,0.38
+PEI,Prince Edward Island,Provinces,2019,Sep,0.33
+PEI,Prince Edward Island,Provinces,2019,Dec,0.31
+PEI,Prince Edward Island,Provinces,2020,Mar,0.25
+PEI,Prince Edward Island,Provinces,2020,Jun,0.26
+PEI,Prince Edward Island,Provinces,2020,Sep,0.27
+PEI,Prince Edward Island,Provinces,2020,Dec,0.2
+PEI,Prince Edward Island,Provinces,2021,Mar,0.22
+PEI,Prince Edward Island,Provinces,2021,Jun,0.17
+PEI,Prince Edward Island,Provinces,2021,Sep,0.17
+PEI,Prince Edward Island,Provinces,2021,Dec,0.14
+PEI,Prince Edward Island,Provinces,2022,Mar,0.15
+PEI,Prince Edward Island,Provinces,2022,Jun,0.14
+PEI,Prince Edward Island,Provinces,2022,Sep,0.13
+PEI,Prince Edward Island,Provinces,2022,Dec,0.13
+PEI,Prince Edward Island,Provinces,2023,Mar,0.11
+PEI,Prince Edward Island,Provinces,2023,Jun,0.15
+PEI,Prince Edward Island,Provinces,2023,Sep,0.11
+PEI,Prince Edward Island,Provinces,2023,Dec,0.13
+PEI,Prince Edward Island,Provinces,2024,Mar,0.15
+PEI,Prince Edward Island,Provinces,2024,Jun,0.16
+PEI,Prince Edward Island,Provinces,2024,Sep,0.19
+PEI,Prince Edward Island,Provinces,2024,Dec,0.23
+PEI,Prince Edward Island,Provinces,2025,Mar,0.18
+PEI,Prince Edward Island,Provinces,2025,Jun,0.2
+PEI,Prince Edward Island,Provinces,2025,Sep,0.17
+PEI,Prince Edward Island,Provinces,2025,Dec,0.2
+QC,Montréal,City,2012,Sep,0.33
+QC,Montréal,City,2012,Dec,0.33
+QC,Montréal,City,2013,Mar,0.35
+QC,Montréal,City,2013,Jun,0.33
+QC,Montréal,City,2013,Sep,0.32
+QC,Montréal,City,2013,Dec,0.33
+QC,Montréal,City,2014,Mar,0.35
+QC,Montréal,City,2014,Jun,0.34
+QC,Montréal,City,2014,Sep,0.35
+QC,Montréal,City,2014,Dec,0.37
+QC,Montréal,City,2015,Mar,0.39
+QC,Montréal,City,2015,Jun,0.38
+QC,Montréal,City,2015,Sep,0.38
+QC,Montréal,City,2015,Dec,0.39
+QC,Montréal,City,2016,Mar,0.4
+QC,Montréal,City,2016,Jun,0.38
+QC,Montréal,City,2016,Sep,0.37
+QC,Montréal,City,2016,Dec,0.34
+QC,Montréal,City,2017,Mar,0.35
+QC,Montréal,City,2017,Jun,0.34
+QC,Montréal,City,2017,Sep,0.31
+QC,Montréal,City,2017,Dec,0.28
+QC,Montréal,City,2018,Mar,0.29
+QC,Montréal,City,2018,Jun,0.29
+QC,Montréal,City,2018,Sep,0.29
+QC,Montréal,City,2018,Dec,0.31
+QC,Montréal,City,2019,Mar,0.3
+QC,Montréal,City,2019,Jun,0.28
+QC,Montréal,City,2019,Sep,0.28
+QC,Montréal,City,2019,Dec,0.27
+QC,Montréal,City,2020,Mar,0.26
+QC,Montréal,City,2020,Jun,0.24
+QC,Montréal,City,2020,Sep,0.25
+QC,Montréal,City,2020,Dec,0.2
+QC,Montréal,City,2021,Mar,0.19
+QC,Montréal,City,2021,Jun,0.16
+QC,Montréal,City,2021,Sep,0.15
+QC,Montréal,City,2021,Dec,0.13
+QC,Montréal,City,2022,Mar,0.12
+QC,Montréal,City,2022,Jun,0.1
+QC,Montréal,City,2022,Sep,0.09
+QC,Montréal,City,2022,Dec,0.1
+QC,Montréal,City,2023,Mar,0.09
+QC,Montréal,City,2023,Jun,0.1
+QC,Montréal,City,2023,Sep,0.1
+QC,Montréal,City,2023,Dec,0.13
+QC,Montréal,City,2024,Mar,0.15
+QC,Montréal,City,2024,Jun,0.15
+QC,Montréal,City,2024,Sep,0.15
+QC,Montréal,City,2024,Dec,0.16
+QC,Montréal,City,2025,Mar,0.17
+QC,Montréal,City,2025,Jun,0.16
+QC,Montréal,City,2025,Sep,0.16
+QC,Montréal,City,2025,Dec,0.16
+QC,Québec,Provinces,2012,Sep,0.33
+QC,Québec,Provinces,2012,Dec,0.33
+QC,Québec,Provinces,2013,Mar,0.35
+QC,Québec,Provinces,2013,Jun,0.34
+QC,Québec,Provinces,2013,Sep,0.33
+QC,Québec,Provinces,2013,Dec,0.35
+QC,Québec,Provinces,2014,Mar,0.37
+QC,Québec,Provinces,2014,Jun,0.36
+QC,Québec,Provinces,2014,Sep,0.37
+QC,Québec,Provinces,2014,Dec,0.39
+QC,Québec,Provinces,2015,Mar,0.42
+QC,Québec,Provinces,2015,Jun,0.41
+QC,Québec,Provinces,2015,Sep,0.41
+QC,Québec,Provinces,2015,Dec,0.42
+QC,Québec,Provinces,2016,Mar,0.44
+QC,Québec,Provinces,2016,Jun,0.43
+QC,Québec,Provinces,2016,Sep,0.42
+QC,Québec,Provinces,2016,Dec,0.4
+QC,Québec,Provinces,2017,Mar,0.41
+QC,Québec,Provinces,2017,Jun,0.4
+QC,Québec,Provinces,2017,Sep,0.37
+QC,Québec,Provinces,2017,Dec,0.34
+QC,Québec,Provinces,2018,Mar,0.34
+QC,Québec,Provinces,2018,Jun,0.35
+QC,Québec,Provinces,2018,Sep,0.35
+QC,Québec,Provinces,2018,Dec,0.38
+QC,Québec,Provinces,2019,Mar,0.38
+QC,Québec,Provinces,2019,Jun,0.36
+QC,Québec,Provinces,2019,Sep,0.36
+QC,Québec,Provinces,2019,Dec,0.36
+QC,Québec,Provinces,2020,Mar,0.35
+QC,Québec,Provinces,2020,Jun,0.34
+QC,Québec,Provinces,2020,Sep,0.35
+QC,Québec,Provinces,2020,Dec,0.3
+QC,Québec,Provinces,2021,Mar,0.28
+QC,Québec,Provinces,2021,Jun,0.24
+QC,Québec,Provinces,2021,Sep,0.22
+QC,Québec,Provinces,2021,Dec,0.2
+QC,Québec,Provinces,2022,Mar,0.18
+QC,Québec,Provinces,2022,Jun,0.15
+QC,Québec,Provinces,2022,Sep,0.13
+QC,Québec,Provinces,2022,Dec,0.12
+QC,Québec,Provinces,2023,Mar,0.13
+QC,Québec,Provinces,2023,Jun,0.13
+QC,Québec,Provinces,2023,Sep,0.13
+QC,Québec,Provinces,2023,Dec,0.15
+QC,Québec,Provinces,2024,Mar,0.17
+QC,Québec,Provinces,2024,Jun,0.17
+QC,Québec,Provinces,2024,Sep,0.17
+QC,Québec,Provinces,2024,Dec,0.18
+QC,Québec,Provinces,2025,Mar,0.19
+QC,Québec,Provinces,2025,Jun,0.18
+QC,Québec,Provinces,2025,Sep,0.17
+QC,Québec,Provinces,2025,Dec,0.18
+QC,Québec City,City,2012,Sep,0.14
+QC,Québec City,City,2012,Dec,0.15
+QC,Québec City,City,2013,Mar,0.16
+QC,Québec City,City,2013,Jun,0.15
+QC,Québec City,City,2013,Sep,0.16
+QC,Québec City,City,2013,Dec,0.18
+QC,Québec City,City,2014,Mar,0.18
+QC,Québec City,City,2014,Jun,0.2
+QC,Québec City,City,2014,Sep,0.19
+QC,Québec City,City,2014,Dec,0.23
+QC,Québec City,City,2015,Mar,0.24
+QC,Québec City,City,2015,Jun,0.24
+QC,Québec City,City,2015,Sep,0.23
+QC,Québec City,City,2015,Dec,0.23
+QC,Québec City,City,2016,Mar,0.25
+QC,Québec City,City,2016,Jun,0.25
+QC,Québec City,City,2016,Sep,0.25
+QC,Québec City,City,2016,Dec,0.24
+QC,Québec City,City,2017,Mar,0.24
+QC,Québec City,City,2017,Jun,0.25
+QC,Québec City,City,2017,Sep,0.25
+QC,Québec City,City,2017,Dec,0.25
+QC,Québec City,City,2018,Mar,0.22
+QC,Québec City,City,2018,Jun,0.25
+QC,Québec City,City,2018,Sep,0.24
+QC,Québec City,City,2018,Dec,0.3
+QC,Québec City,City,2019,Mar,0.28
+QC,Québec City,City,2019,Jun,0.28
+QC,Québec City,City,2019,Sep,0.27
+QC,Québec City,City,2019,Dec,0.28
+QC,Québec City,City,2020,Mar,0.28
+QC,Québec City,City,2020,Jun,0.27
+QC,Québec City,City,2020,Sep,0.3
+QC,Québec City,City,2020,Dec,0.25
+QC,Québec City,City,2021,Mar,0.24
+QC,Québec City,City,2021,Jun,0.22
+QC,Québec City,City,2021,Sep,0.2
+QC,Québec City,City,2021,Dec,0.19
+QC,Québec City,City,2022,Mar,0.17
+QC,Québec City,City,2022,Jun,0.15
+QC,Québec City,City,2022,Sep,0.12
+QC,Québec City,City,2022,Dec,0.1
+QC,Québec City,City,2023,Mar,0.11
+QC,Québec City,City,2023,Jun,0.11
+QC,Québec City,City,2023,Sep,0.11
+QC,Québec City,City,2023,Dec,0.12
+QC,Québec City,City,2024,Mar,0.12
+QC,Québec City,City,2024,Jun,0.14
+QC,Québec City,City,2024,Sep,0.13
+QC,Québec City,City,2024,Dec,0.14
+QC,Québec City,City,2025,Mar,0.13
+QC,Québec City,City,2025,Jun,0.11
+QC,Québec City,City,2025,Sep,0.11
+QC,Québec City,City,2025,Dec,0.11
+QC,Saguenay,City,2012,Sep,0.22
+QC,Saguenay,City,2012,Dec,0.22
+QC,Saguenay,City,2013,Mar,0.23
+QC,Saguenay,City,2013,Jun,0.21
+QC,Saguenay,City,2013,Sep,0.24
+QC,Saguenay,City,2013,Dec,0.23
+QC,Saguenay,City,2014,Mar,0.22
+QC,Saguenay,City,2014,Jun,0.26
+QC,Saguenay,City,2014,Sep,0.26
+QC,Saguenay,City,2014,Dec,0.31
+QC,Saguenay,City,2015,Mar,0.36
+QC,Saguenay,City,2015,Jun,0.33
+QC,Saguenay,City,2015,Sep,0.34
+QC,Saguenay,City,2015,Dec,0.41
+QC,Saguenay,City,2016,Mar,0.47
+QC,Saguenay,City,2016,Jun,0.5
+QC,Saguenay,City,2016,Sep,0.49
+QC,Saguenay,City,2016,Dec,0.5
+QC,Saguenay,City,2017,Mar,0.49
+QC,Saguenay,City,2017,Jun,0.49
+QC,Saguenay,City,2017,Sep,0.51
+QC,Saguenay,City,2017,Dec,0.43
+QC,Saguenay,City,2018,Mar,0.4
+QC,Saguenay,City,2018,Jun,0.45
+QC,Saguenay,City,2018,Sep,0.46
+QC,Saguenay,City,2018,Dec,0.48
+QC,Saguenay,City,2019,Mar,0.45
+QC,Saguenay,City,2019,Jun,0.46
+QC,Saguenay,City,2019,Sep,0.47
+QC,Saguenay,City,2019,Dec,0.5
+QC,Saguenay,City,2020,Mar,0.49
+QC,Saguenay,City,2020,Jun,0.45
+QC,Saguenay,City,2020,Sep,0.48
+QC,Saguenay,City,2020,Dec,0.34
+QC,Saguenay,City,2021,Mar,0.35
+QC,Saguenay,City,2021,Jun,0.33
+QC,Saguenay,City,2021,Sep,0.31
+QC,Saguenay,City,2021,Dec,0.31
+QC,Saguenay,City,2022,Mar,0.27
+QC,Saguenay,City,2022,Jun,0.26
+QC,Saguenay,City,2022,Sep,0.21
+QC,Saguenay,City,2022,Dec,0.18
+QC,Saguenay,City,2023,Mar,0.17
+QC,Saguenay,City,2023,Jun,0.14
+QC,Saguenay,City,2023,Sep,0.15
+QC,Saguenay,City,2023,Dec,0.21
+QC,Saguenay,City,2024,Mar,0.18
+QC,Saguenay,City,2024,Jun,0.18
+QC,Saguenay,City,2024,Sep,0.2
+QC,Saguenay,City,2024,Dec,0.22
+QC,Saguenay,City,2025,Mar,0.23
+QC,Saguenay,City,2025,Jun,0.2
+QC,Saguenay,City,2025,Sep,0.21
+QC,Saguenay,City,2025,Dec,0.21
+QC,Sherbrooke,City,2012,Sep,0.31
+QC,Sherbrooke,City,2012,Dec,0.29
+QC,Sherbrooke,City,2013,Mar,0.28
+QC,Sherbrooke,City,2013,Jun,0.3
+QC,Sherbrooke,City,2013,Sep,0.27
+QC,Sherbrooke,City,2013,Dec,0.31
+QC,Sherbrooke,City,2014,Mar,0.3
+QC,Sherbrooke,City,2014,Jun,0.33
+QC,Sherbrooke,City,2014,Sep,0.38
+QC,Sherbrooke,City,2014,Dec,0.39
+QC,Sherbrooke,City,2015,Mar,0.4
+QC,Sherbrooke,City,2015,Jun,0.36
+QC,Sherbrooke,City,2015,Sep,0.38
+QC,Sherbrooke,City,2015,Dec,0.35
+QC,Sherbrooke,City,2016,Mar,0.43
+QC,Sherbrooke,City,2016,Jun,0.5
+QC,Sherbrooke,City,2016,Sep,0.47
+QC,Sherbrooke,City,2016,Dec,0.43
+QC,Sherbrooke,City,2017,Mar,0.38
+QC,Sherbrooke,City,2017,Jun,0.37
+QC,Sherbrooke,City,2017,Sep,0.34
+QC,Sherbrooke,City,2017,Dec,0.34
+QC,Sherbrooke,City,2018,Mar,0.33
+QC,Sherbrooke,City,2018,Jun,0.33
+QC,Sherbrooke,City,2018,Sep,0.37
+QC,Sherbrooke,City,2018,Dec,0.37
+QC,Sherbrooke,City,2019,Mar,0.36
+QC,Sherbrooke,City,2019,Jun,0.32
+QC,Sherbrooke,City,2019,Sep,0.29
+QC,Sherbrooke,City,2019,Dec,0.3
+QC,Sherbrooke,City,2020,Mar,0.32
+QC,Sherbrooke,City,2020,Jun,0.3
+QC,Sherbrooke,City,2020,Sep,0.32
+QC,Sherbrooke,City,2020,Dec,0.29
+QC,Sherbrooke,City,2021,Mar,0.27
+QC,Sherbrooke,City,2021,Jun,0.25
+QC,Sherbrooke,City,2021,Sep,0.22
+QC,Sherbrooke,City,2021,Dec,0.17
+QC,Sherbrooke,City,2022,Mar,0.13
+QC,Sherbrooke,City,2022,Jun,0.13
+QC,Sherbrooke,City,2022,Sep,0.11
+QC,Sherbrooke,City,2022,Dec,0.09
+QC,Sherbrooke,City,2023,Mar,0.1
+QC,Sherbrooke,City,2023,Jun,0.1
+QC,Sherbrooke,City,2023,Sep,0.08
+QC,Sherbrooke,City,2023,Dec,0.08
+QC,Sherbrooke,City,2024,Mar,0.08
+QC,Sherbrooke,City,2024,Jun,0.13
+QC,Sherbrooke,City,2024,Sep,0.1
+QC,Sherbrooke,City,2024,Dec,0.12
+QC,Sherbrooke,City,2025,Mar,0.1
+QC,Sherbrooke,City,2025,Jun,0.11
+QC,Sherbrooke,City,2025,Sep,0.12
+QC,Sherbrooke,City,2025,Dec,0.13
+QC,Trois-Riviéres,City,2012,Sep,0.37
+QC,Trois-Riviéres,City,2012,Dec,0.34
+QC,Trois-Riviéres,City,2013,Mar,0.34
+QC,Trois-Riviéres,City,2013,Jun,0.33
+QC,Trois-Riviéres,City,2013,Sep,0.36
+QC,Trois-Riviéres,City,2013,Dec,0.43
+QC,Trois-Riviéres,City,2014,Mar,0.38
+QC,Trois-Riviéres,City,2014,Jun,0.39
+QC,Trois-Riviéres,City,2014,Sep,0.39
+QC,Trois-Riviéres,City,2014,Dec,0.39
+QC,Trois-Riviéres,City,2015,Mar,0.46
+QC,Trois-Riviéres,City,2015,Jun,0.42
+QC,Trois-Riviéres,City,2015,Sep,0.45
+QC,Trois-Riviéres,City,2015,Dec,0.51
+QC,Trois-Riviéres,City,2016,Mar,0.59
+QC,Trois-Riviéres,City,2016,Jun,0.64
+QC,Trois-Riviéres,City,2016,Sep,0.67
+QC,Trois-Riviéres,City,2016,Dec,0.59
+QC,Trois-Riviéres,City,2017,Mar,0.61
+QC,Trois-Riviéres,City,2017,Jun,0.56
+QC,Trois-Riviéres,City,2017,Sep,0.51
+QC,Trois-Riviéres,City,2017,Dec,0.42
+QC,Trois-Riviéres,City,2018,Mar,0.47
+QC,Trois-Riviéres,City,2018,Jun,0.47
+QC,Trois-Riviéres,City,2018,Sep,0.48
+QC,Trois-Riviéres,City,2018,Dec,0.5
+QC,Trois-Riviéres,City,2019,Mar,0.52
+QC,Trois-Riviéres,City,2019,Jun,0.43
+QC,Trois-Riviéres,City,2019,Sep,0.44
+QC,Trois-Riviéres,City,2019,Dec,0.45
+QC,Trois-Riviéres,City,2020,Mar,0.43
+QC,Trois-Riviéres,City,2020,Jun,0.37
+QC,Trois-Riviéres,City,2020,Sep,0.39
+QC,Trois-Riviéres,City,2020,Dec,0.3
+QC,Trois-Riviéres,City,2021,Mar,0.3
+QC,Trois-Riviéres,City,2021,Jun,0.3
+QC,Trois-Riviéres,City,2021,Sep,0.3
+QC,Trois-Riviéres,City,2021,Dec,0.26
+QC,Trois-Riviéres,City,2022,Mar,0.2
+QC,Trois-Riviéres,City,2022,Jun,0.17
+QC,Trois-Riviéres,City,2022,Sep,0.14
+QC,Trois-Riviéres,City,2022,Dec,0.13
+QC,Trois-Riviéres,City,2023,Mar,0.1
+QC,Trois-Riviéres,City,2023,Jun,0.09
+QC,Trois-Riviéres,City,2023,Sep,0.12
+QC,Trois-Riviéres,City,2023,Dec,0.13
+QC,Trois-Riviéres,City,2024,Mar,0.14
+QC,Trois-Riviéres,City,2024,Jun,0.17
+QC,Trois-Riviéres,City,2024,Sep,0.15
+QC,Trois-Riviéres,City,2024,Dec,0.13
+QC,Trois-Riviéres,City,2025,Mar,0.15
+QC,Trois-Riviéres,City,2025,Jun,0.09
+QC,Trois-Riviéres,City,2025,Sep,0.11
+QC,Trois-Riviéres,City,2025,Dec,0.13
+SK,Regina,City,2012,Sep,0.28
+SK,Regina,City,2012,Dec,0.3
+SK,Regina,City,2013,Mar,0.31
+SK,Regina,City,2013,Jun,0.31
+SK,Regina,City,2013,Sep,0.25
+SK,Regina,City,2013,Dec,0.27
+SK,Regina,City,2014,Mar,0.31
+SK,Regina,City,2014,Jun,0.26
+SK,Regina,City,2014,Sep,0.31
+SK,Regina,City,2014,Dec,0.32
+SK,Regina,City,2015,Mar,0.38
+SK,Regina,City,2015,Jun,0.38
+SK,Regina,City,2015,Sep,0.35
+SK,Regina,City,2015,Dec,0.4
+SK,Regina,City,2016,Mar,0.45
+SK,Regina,City,2016,Jun,0.48
+SK,Regina,City,2016,Sep,0.46
+SK,Regina,City,2016,Dec,0.47
+SK,Regina,City,2017,Mar,0.49
+SK,Regina,City,2017,Jun,0.51
+SK,Regina,City,2017,Sep,0.5
+SK,Regina,City,2017,Dec,0.48
+SK,Regina,City,2018,Mar,0.53
+SK,Regina,City,2018,Jun,0.58
+SK,Regina,City,2018,Sep,0.65
+SK,Regina,City,2018,Dec,0.59
+SK,Regina,City,2019,Mar,0.64
+SK,Regina,City,2019,Jun,0.68
+SK,Regina,City,2019,Sep,0.63
+SK,Regina,City,2019,Dec,0.62
+SK,Regina,City,2020,Mar,0.69
+SK,Regina,City,2020,Jun,0.73
+SK,Regina,City,2020,Sep,0.71
+SK,Regina,City,2020,Dec,0.57
+SK,Regina,City,2021,Mar,0.57
+SK,Regina,City,2021,Jun,0.51
+SK,Regina,City,2021,Sep,0.48
+SK,Regina,City,2021,Dec,0.48
+SK,Regina,City,2022,Mar,0.53
+SK,Regina,City,2022,Jun,0.55
+SK,Regina,City,2022,Sep,0.57
+SK,Regina,City,2022,Dec,0.55
+SK,Regina,City,2023,Mar,0.54
+SK,Regina,City,2023,Jun,0.5
+SK,Regina,City,2023,Sep,0.48
+SK,Regina,City,2023,Dec,0.52
+SK,Regina,City,2024,Mar,0.51
+SK,Regina,City,2024,Jun,0.47
+SK,Regina,City,2024,Sep,0.44
+SK,Regina,City,2024,Dec,0.45
+SK,Regina,City,2025,Mar,0.45
+SK,Regina,City,2025,Jun,0.45
+SK,Regina,City,2025,Sep,0.45
+SK,Regina,City,2025,Dec,0.43
+SK,Saskatchewan,Provinces,2012,Sep,0.37
+SK,Saskatchewan,Provinces,2012,Dec,0.37
+SK,Saskatchewan,Provinces,2013,Mar,0.36
+SK,Saskatchewan,Provinces,2013,Jun,0.34
+SK,Saskatchewan,Provinces,2013,Sep,0.3
+SK,Saskatchewan,Provinces,2013,Dec,0.32
+SK,Saskatchewan,Provinces,2014,Mar,0.35
+SK,Saskatchewan,Provinces,2014,Jun,0.31
+SK,Saskatchewan,Provinces,2014,Sep,0.32
+SK,Saskatchewan,Provinces,2014,Dec,0.36
+SK,Saskatchewan,Provinces,2015,Mar,0.41
+SK,Saskatchewan,Provinces,2015,Jun,0.43
+SK,Saskatchewan,Provinces,2015,Sep,0.45
+SK,Saskatchewan,Provinces,2015,Dec,0.49
+SK,Saskatchewan,Provinces,2016,Mar,0.54
+SK,Saskatchewan,Provinces,2016,Jun,0.57
+SK,Saskatchewan,Provinces,2016,Sep,0.61
+SK,Saskatchewan,Provinces,2016,Dec,0.62
+SK,Saskatchewan,Provinces,2017,Mar,0.62
+SK,Saskatchewan,Provinces,2017,Jun,0.66
+SK,Saskatchewan,Provinces,2017,Sep,0.65
+SK,Saskatchewan,Provinces,2017,Dec,0.66
+SK,Saskatchewan,Provinces,2018,Mar,0.66
+SK,Saskatchewan,Provinces,2018,Jun,0.67
+SK,Saskatchewan,Provinces,2018,Sep,0.7
+SK,Saskatchewan,Provinces,2018,Dec,0.72
+SK,Saskatchewan,Provinces,2019,Mar,0.73
+SK,Saskatchewan,Provinces,2019,Jun,0.74
+SK,Saskatchewan,Provinces,2019,Sep,0.72
+SK,Saskatchewan,Provinces,2019,Dec,0.72
+SK,Saskatchewan,Provinces,2020,Mar,0.74
+SK,Saskatchewan,Provinces,2020,Jun,0.75
+SK,Saskatchewan,Provinces,2020,Sep,0.72
+SK,Saskatchewan,Provinces,2020,Dec,0.63
+SK,Saskatchewan,Provinces,2021,Mar,0.63
+SK,Saskatchewan,Provinces,2021,Jun,0.57
+SK,Saskatchewan,Provinces,2021,Sep,0.52
+SK,Saskatchewan,Provinces,2021,Dec,0.5
+SK,Saskatchewan,Provinces,2022,Mar,0.51
+SK,Saskatchewan,Provinces,2022,Jun,0.5
+SK,Saskatchewan,Provinces,2022,Sep,0.52
+SK,Saskatchewan,Provinces,2022,Dec,0.51
+SK,Saskatchewan,Provinces,2023,Mar,0.51
+SK,Saskatchewan,Provinces,2023,Jun,0.46
+SK,Saskatchewan,Provinces,2023,Sep,0.44
+SK,Saskatchewan,Provinces,2023,Dec,0.46
+SK,Saskatchewan,Provinces,2024,Mar,0.49
+SK,Saskatchewan,Provinces,2024,Jun,0.46
+SK,Saskatchewan,Provinces,2024,Sep,0.44
+SK,Saskatchewan,Provinces,2024,Dec,0.44
+SK,Saskatchewan,Provinces,2025,Mar,0.44
+SK,Saskatchewan,Provinces,2025,Jun,0.41
+SK,Saskatchewan,Provinces,2025,Sep,0.4
+SK,Saskatchewan,Provinces,2025,Dec,0.41
+SK,Saskatoon,City,2012,Sep,0.26
+SK,Saskatoon,City,2012,Dec,0.28
+SK,Saskatoon,City,2013,Mar,0.28
+SK,Saskatoon,City,2013,Jun,0.27
+SK,Saskatoon,City,2013,Sep,0.26
+SK,Saskatoon,City,2013,Dec,0.27
+SK,Saskatoon,City,2014,Mar,0.28
+SK,Saskatoon,City,2014,Jun,0.25
+SK,Saskatoon,City,2014,Sep,0.21
+SK,Saskatoon,City,2014,Dec,0.27
+SK,Saskatoon,City,2015,Mar,0.29
+SK,Saskatoon,City,2015,Jun,0.34
+SK,Saskatoon,City,2015,Sep,0.36
+SK,Saskatoon,City,2015,Dec,0.38
+SK,Saskatoon,City,2016,Mar,0.39
+SK,Saskatoon,City,2016,Jun,0.43
+SK,Saskatoon,City,2016,Sep,0.48
+SK,Saskatoon,City,2016,Dec,0.51
+SK,Saskatoon,City,2017,Mar,0.52
+SK,Saskatoon,City,2017,Jun,0.55
+SK,Saskatoon,City,2017,Sep,0.53
+SK,Saskatoon,City,2017,Dec,0.55
+SK,Saskatoon,City,2018,Mar,0.52
+SK,Saskatoon,City,2018,Jun,0.55
+SK,Saskatoon,City,2018,Sep,0.56
+SK,Saskatoon,City,2018,Dec,0.57
+SK,Saskatoon,City,2019,Mar,0.57
+SK,Saskatoon,City,2019,Jun,0.59
+SK,Saskatoon,City,2019,Sep,0.61
+SK,Saskatoon,City,2019,Dec,0.62
+SK,Saskatoon,City,2020,Mar,0.6
+SK,Saskatoon,City,2020,Jun,0.56
+SK,Saskatoon,City,2020,Sep,0.52
+SK,Saskatoon,City,2020,Dec,0.43
+SK,Saskatoon,City,2021,Mar,0.44
+SK,Saskatoon,City,2021,Jun,0.42
+SK,Saskatoon,City,2021,Sep,0.37
+SK,Saskatoon,City,2021,Dec,0.35
+SK,Saskatoon,City,2022,Mar,0.32
+SK,Saskatoon,City,2022,Jun,0.31
+SK,Saskatoon,City,2022,Sep,0.34
+SK,Saskatoon,City,2022,Dec,0.35
+SK,Saskatoon,City,2023,Mar,0.34
+SK,Saskatoon,City,2023,Jun,0.28
+SK,Saskatoon,City,2023,Sep,0.29
+SK,Saskatoon,City,2023,Dec,0.29
+SK,Saskatoon,City,2024,Mar,0.33
+SK,Saskatoon,City,2024,Jun,0.3
+SK,Saskatoon,City,2024,Sep,0.3
+SK,Saskatoon,City,2024,Dec,0.32
+SK,Saskatoon,City,2025,Mar,0.32
+SK,Saskatoon,City,2025,Jun,0.31
+SK,Saskatoon,City,2025,Sep,0.25
+SK,Saskatoon,City,2025,Dec,0.25
